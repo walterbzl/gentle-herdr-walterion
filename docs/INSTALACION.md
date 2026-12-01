@@ -55,7 +55,7 @@ Por omisión `~\.config\herdr-app`. Para otra, usa `-HerdrHome` (o la variable `
 | `-Lanzador` | Lanzador `gentle-shell` de WindowsApps con `PI_OFFLINE=1`. |
 | `-LocalAppData` | Otra carpeta LocalAppData (pruebas). |
 | `-Equipo`, `-ActualizarEquipo`, `-Forzar` | Paquete de equipo de tu empresa: ver [EQUIPO.md](EQUIPO.md). |
-| `-Perfil`, `-Proyectos` (`-RaizProyectos`), `-InstalarTerceros`, `-EjecutarHooks` | Perfil personal (repositorio aparte): ver [PERFIL.md](PERFIL.md). |
+| `-Perfil`, `-Proyectos` (`-RaizProyectos`), `-InstalarTerceros`, `-EjecutarHooks` | Perfil personal (carpeta `perfil\` de este repositorio o la tuya): ver [PERFIL.md](PERFIL.md). |
 | `-NoInteractivo` | No pregunta. |
 | `-OmitirComprobaciones` | No exige Herdr ni Gentle Shell. |
 

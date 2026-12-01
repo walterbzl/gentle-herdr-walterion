@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "_doc": ["Ampliaciones PERSONALES del mapa de skills (viajan en el perfil, no en el producto): mismo formato que skills-map.json. La pestaña Proyecto las suma a las del mapa compartido, clave por clave, y a «siempre».", "Aquí van las skills propias de tu empresa o equipo."],
+  "map": {}
+}

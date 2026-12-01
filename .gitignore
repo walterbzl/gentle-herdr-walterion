@@ -17,11 +17,15 @@ gentle-herdr/
 # Secretos
 *.pem
 auth.json
-# El perfil personal NO vive en este repositorio: va en su propio repositorio (gentle-herdr-walterion-perfil)
-perfil/
+# El perfil público y genérico vive en perfil/ (se versiona; los settings.json y *.local.json de perfil/ son parte del perfil)
+!perfil/settings.json
+!perfil/gentle-shell/settings.json
+!perfil/flujo/proyecto/skills-map.local.json
 gentle-herdr-walterion-perfil/
 perfil-*/
 perfil*.zip
 mi-perfil*
+# Privado de este equipo (capturas, notas de trabajo...): nunca se versiona ni se publica
+local/
 # Marca interna del exportador
 .gentle-herdr-export

@@ -73,7 +73,7 @@ Opciones útiles (todas en `instalar.ps1`, ver [docs/INSTALACION.md](docs/INSTAL
 | `-TemaPi` | Copia el tema `crimson-dark` a Gentle Shell. |
 | `-Fuente` | Instala **JetBrains Mono** para tu usuario (sin admin) y la pone como fuente de la terminal en el `settings.json` de Herdr. Sin `-Fuente` solo comprueba y avisa. `-FuenteOrigen <carpeta o .zip>` usa tus archivos en vez de la descarga oficial. |
 | `-Lanzador` | Escribe el `gentle-shell.cmd` de WindowsApps: abre el Gentle Shell empaquetado y pone `PI_OFFLINE=1` si no lo defines (arranque unos 14 s más rápido, sin chequeos de red). Respalda el anterior. |
-| `-Perfil <carpeta o .zip>` | Aplica un **perfil personal** encima (el repositorio de perfil aparte; ver [Llevar mi espacio a otro equipo](#-llevar-mi-espacio-a-otro-equipo)). |
+| `-Perfil <carpeta o .zip>` | Aplica un **perfil personal** encima (el de este repositorio está en `perfil\`; ver [Llevar mi espacio a otro equipo](#-llevar-mi-espacio-a-otro-equipo)). |
 | `-Proyectos <carpeta>` | La carpeta donde clonas tus proyectos en este equipo (traduce `{{PROYECTOS}}` del perfil; si falta, pregunta). |
 | `-InstalarTerceros` | Con `-Perfil`: reinstala las skills y plugins de terceros que lista el perfil (`npx skills add`, `claude plugin install`). |
 | `-Equipo <carpeta o URL git>` | Además del producto, instala el **paquete de equipo** de tu empresa (reglas, skills, perfil «Flujo»). Ver [docs/EQUIPO.md](docs/EQUIPO.md). |
@@ -244,23 +244,24 @@ El perfil **«Flujo»** (en el paquete de equipo, `perfil-gentle.json`) fija los
 
 ## 🧳 Llevar mi espacio a otro equipo
 
-Este repositorio es **solo el producto**: no trae rutas, reglas de empresa, notas ni ajustes personales. Mi espacio de trabajo —configuración de Herdr, reglas, skills propias (revisadas), temas y la lista de skills de terceros— vive en **otro repositorio**, [`gentle-herdr-walterion-perfil`](https://github.com/walterbzl/gentle-herdr-walterion-perfil), que es **público y genérico**: no lleva nombres de empresa ni de proyectos, ni skills confidenciales. Se aplica **encima** del producto con un solo comando:
+El producto no trae rutas, reglas de empresa, notas ni ajustes personales. Mi espacio de trabajo —configuración de Herdr, reglas, skills propias (revisadas), temas y la lista de skills de terceros— vive en la carpeta [`perfil/`](perfil/) de este mismo repositorio, que es **pública y genérica**: no lleva nombres de empresa ni de proyectos, ni skills confidenciales. Se aplica **encima** del producto con un solo comando, desde la carpeta del repositorio clonado:
 
 ```powershell
-git clone https://github.com/walterbzl/gentle-herdr-walterion-perfil C:\perfiles\mi-perfil
-.\instalar.ps1 -Perfil C:\perfiles\mi-perfil -Proyectos D:\proyectos
+.\instalar.ps1 -Perfil .\perfil -Proyectos D:\proyectos
 ```
 
-`-Perfil` acepta la carpeta clonada o un `.zip` (también el que descarga GitHub). `-Proyectos` es la carpeta donde clonarás tus proyectos en el equipo nuevo.
+`-Perfil` acepta una carpeta de perfil (como `perfil\`) o un `.zip` con ella. `-Proyectos` es la carpeta donde clonarás tus proyectos en el equipo nuevo.
 
 - Las rutas del perfil son variables (`%USERPROFILE%`, `{{PROYECTOS}}`, `{{HERDR_HOME}}`) y se **traducen** al equipo nuevo.
 - Instala las skills propias en `~\.claude\skills` y `~\.agents\skills` (con respaldo de lo que ya tenías) y aplica el tema de Herdr y de Gentle Shell (solo la clave `theme`).
 - Las skills de **terceros** no se copian: el instalador imprime la lista con su origen y cómo reinstalarlas; con `-InstalarTerceros` ejecuta esos comandos (solo `npx`, `claude` y `git`).
-- Las skills de una empresa **no viajan** en ese repositorio: se reinstalan en el equipo propio desde una fuente privada (ver [docs/PERFIL.md](docs/PERFIL.md)).
+- Las skills de una empresa **no viajan** en `perfil/`: se reinstalan en el equipo propio desde una fuente privada (ver [docs/PERFIL.md](docs/PERFIL.md)).
 - **Las notas nunca viajan** (son de cada equipo), ni credenciales, sesiones, cachés o telemetría.
 - Todo se respalda y `desinstalar.ps1` lo deshace.
 
 Formato, revisión de sensibilidad de las skills y reglas de seguridad: [docs/PERFIL.md](docs/PERFIL.md). Si clonas este producto para ti, **no apliques mi perfil**: úsalo como ejemplo y haz el tuyo.
+
+> **`local/` es privado.** La carpeta `local/` del repositorio (capturas de pantalla, evidencia de QA, apuntes de este equipo) está en `.gitignore`: **nunca se versiona ni se publica**. El flujo de trabajo del autor (editar aquí → `scripts\revisar-fugas.ps1` → `sincronizar.ps1` → commit) está en [docs/DESARROLLO.md](docs/DESARROLLO.md).
 
 ## 🧹 Desinstalar
 
@@ -304,6 +305,7 @@ node --test flujo/tests/servers/ flujo/tests/skills/ flujo/tests/sql/ flujo/test
 node --test flujo/lognorm/tests/
 powershell -NoProfile -ExecutionPolicy Bypass -File flujo\tests\server\flujo-server.tests.ps1   # necesita Herdr en marcha
 powershell -NoProfile -ExecutionPolicy Bypass -File tests\instalar.tests.ps1      # instalador, en carpetas temporales
+powershell -NoProfile -ExecutionPolicy Bypass -File tests\sincronizar.tests.ps1   # sincronizar.ps1, en una carpeta temporal
 ```
 
 `flujo-server` necesita Herdr en marcha (usa su `hc` real). Las pruebas que necesitan proyectos reales no se incluyen. Por carpeta: `cambios` (árbol, grafo, marcas RDD), `github` (PRs e Issues), `trabajo` (Workers, Ver todos y Todos), `auditorias` (agentes y ejecuciones), `proyecto` y `project` (monorepo, repos separados, grupos de worktrees, caché de la vista), `core` (pestaña Core), `odd` y `ver` (formato ODD y visor), `metricas` (muestras e informes), `tabs` (botones, lanzamiento y ventanas), `servers` (Servidores, jobs y publicador de logs) y `ui` (franja, iconos, copias de `tokens.js`).

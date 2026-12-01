@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "nombre": "Perfil genérico",
+  "variables": {
+    "%USERPROFILE%": "carpeta de usuario del equipo nuevo",
+    "{{PROYECTOS}}": "carpeta donde clonas tus proyectos (-RaizProyectos)",
+    "{{HERDR_HOME}}": "carpeta de Herdr del equipo nuevo"
+  },
+  "contenido": {
+    "reglas": 5,
+    "skillsPropias": ["estandar-logs", "auditar-pruebas", "auditor", "formato-odd", "overengineering-audit", "revisor", "tester"],
+    "skillsTerceros": 74,
+    "pluginsTerceros": 2,
+    "temaHerdr": "",
+    "temaGentleShell": "crimson-dark",
+    "temasGentleShell": 3
+  }
+}

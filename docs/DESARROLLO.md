@@ -1,5 +1,16 @@
 # Desarrollo y pruebas
 
+## Flujo de trabajo (carpeta oficial única)
+
+Este repositorio es la única carpeta oficial: se edita **aquí** y se lleva a Herdr con un comando. No edites los mods directamente en la carpeta de Herdr (la próxima sincronización los reemplaza, con respaldo).
+
+1. **Edita en el repositorio** (`herdr-app\`, `perfil\`, `docs\`, `scripts\`…).
+2. **Revisa fugas**: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts\revisar-fugas.ps1` → debe terminar con `0 coincidencias` (código 0). Revisa todo lo que git va a versionar —también `perfil\` y los archivos nuevos— con las reglas estrictas del exportador; los nombres de empresa, proyectos y personas que busca **no están en el repositorio**: los lee de `flujo\exportar.ps1` en tu carpeta de Herdr (`-Reglas` para otra ruta). Código 1 = fugas (no hagas commit), 2 = no pudo revisar.
+3. **Sincroniza a Herdr**: primero `.\sincronizar.ps1 -WhatIf` (lista `NUEVO` / `ACTUALIZAR` / `PROTEGIDO` y el resumen sin escribir nada) y después `.\sincronizar.ps1`. Copia los mods `es-*` y `flujo-*`, temas, layouts y `flujo\`; mezcla la sección `layout:herdr-funky-es` de los atajos en `keys.json`; conserva tus `reglasDir` y `okfRoot` de `flujo\flujo.json`. Respalda lo que reemplaza en `<Herdr>\respaldos\sincronizar-<fecha>\` y **nunca borra** nada. Nunca toca lo privado: `equipo\`, `data\` (notas), `odd\`, `flujo\metricas\datos\`, `flujo\tests\qa-*`, las pruebas con proyectos reales, cualquier `*.local.json` (como `flujo\auditor-reglas.local.json`), `windows.json`, `settings.json`, `shared.json`, `view.json` y las copias `*.bak*`.
+4. **Prueba** (abajo) y haz **commit / push**.
+
+`local\` es privado (capturas, evidencia de QA): está en `.gitignore` y `revisar-fugas.ps1` falla si git llegara a versionar algo de ahí. `flujo\exportar.ps1 -Forzar` ya **no** se usa sobre esta carpeta: regeneraba el destino desde la carpeta de Herdr borrando todo menos `.git` (también `perfil\` y `local\`); su marca `.gentle-herdr-export` está apartada en `local\` para que se niegue a hacerlo.
+
 ## Estructura
 
 ```text
@@ -12,7 +23,11 @@ equipo-plantilla\  plantilla VACÍA del paquete de equipo (ver EQUIPO.md)
 licencias\      textos de licencia de terceros
 scripts\        código común del instalador (comun.ps1), del paquete de equipo (equipo.ps1), del perfil (perfil.ps1) y de la fuente y el lanzador (fuente.ps1)
 tests\          pruebas del instalador (en carpetas temporales; no tocan tu Herdr)
-MANIFIESTO.sha256   hash de cada archivo de la exportación
+perfil\         perfil personal público y genérico para instalar.ps1 -Perfil (ver PERFIL.md)
+local\          privado de este equipo (capturas...): ignorado por git, nunca se publica
+sincronizar.ps1     copia el código del repositorio a tu Herdr (flujo de trabajo de arriba)
+scripts\revisar-fugas.ps1   revisión de fugas antes de cada commit
+MANIFIESTO.sha256   hash de cada archivo versionado (perfil\ lleva el suyo)
 ```
 
 ## Pruebas
@@ -23,6 +38,7 @@ MANIFIESTO.sha256   hash de cada archivo de la exportación
 | Normalizador de logs | `node --test flujo/lognorm/tests/` |
 | `flujo-server` y normalizador en vivo | `powershell -NoProfile -ExecutionPolicy Bypass -File flujo\tests\server\flujo-server.tests.ps1`: **necesita Herdr en marcha** |
 | Instalador | `powershell -NoProfile -ExecutionPolicy Bypass -File tests\instalar.tests.ps1` (desde la raíz del repositorio) |
+| Sincronizar | `powershell -NoProfile -ExecutionPolicy Bypass -File tests\sincronizar.tests.ps1` (desde la raíz; usa una carpeta de Herdr temporal) |
 
 Las pruebas que necesitan proyectos reales (`*.real.test.mjs`, `live.test.mjs`, las que usan datos de proyectos reales) y la evidencia de QA en vivo (`flujo/tests/qa-*/`) no se incluyen en este repositorio.
 

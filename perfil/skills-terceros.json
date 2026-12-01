@@ -1,0 +1,1160 @@
+{
+  "version": 1,
+  "_doc": "Skills y plugins que no son tuyos. Nunca se copia su contenido: instalar.ps1 -Perfil muestra esta lista y, con -InstalarTerceros, ejecuta los comandos (solo npx, claude y git).",
+  "total": 76,
+  "skills": 74,
+  "plugins": 2,
+  "elementos": [
+    {
+      "tipo": "skill",
+      "nombre": "ai-sdk-5",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "angular-architecture",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "angular-core",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "angular-forms",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "angular-performance",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "archify",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "tt-a1i/archify",
+        "url": "https://github.com/tt-a1i/archify.git",
+        "ruta": "archify/SKILL.md",
+        "autor": "tt-a1i",
+        "version": "3.2"
+      },
+      "instalar": {
+        "pista": "npx skills add tt-a1i/archify --skill archify",
+        "comandos": [
+          ["npx", "skills", "add", "tt-a1i/archify", "--skill", "archify"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "branch-pr",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "2.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "built-in-browser",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "chained-pr",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "chrome-browser",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "cognitive-doc-design",
+      "donde": ["~/.claude/skills", "~/.agents/skills", "~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "comment-writer",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "computer-use",
+      "donde": ["~/.agents/skills", "~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca.git",
+        "ruta": "skills/computer-use/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add stablyai/orca --skill computer-use",
+        "comandos": [
+          ["npx", "skills", "add", "stablyai/orca", "--skill", "computer-use"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "context7-mcp",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "detalle": "origen desconocido"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "deep-research",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "django-drf",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "docs",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "docx",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "ego-browser",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "version": "2.2.1"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "electron",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "elixir-antipatterns",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "tsardinasGitHub",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "find-docs",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "detalle": "origen desconocido"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "find-skills",
+      "donde": ["~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "vercel-labs/skills",
+        "url": "https://github.com/vercel-labs/skills.git",
+        "ruta": "skills/find-skills/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add vercel-labs/skills --skill find-skills",
+        "comandos": [
+          ["npx", "skills", "add", "vercel-labs/skills", "--skill", "find-skills"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "frontend-design",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "github-pr",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "go-testing",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "google-workspace",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "hexagonal-architecture-layers-java",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "diegnghrmr",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "hyperframes-cli",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes.git",
+        "ruta": "skills/hyperframes-cli/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add heygen-com/hyperframes --skill hyperframes-cli",
+        "comandos": [
+          ["npx", "skills", "add", "heygen-com/hyperframes", "--skill", "hyperframes-cli"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "import-memory",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "issue-creation",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.6"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "java-21",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "diegnghrmr",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "jira-epic",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "jira-task",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "judgment-day",
+      "donde": ["~/.claude/skills", "~/.agents/skills", "~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.7"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "morning",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "nextjs-15",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "nodejs-backend-patterns",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "wshobson/agents",
+        "url": "https://github.com/wshobson/agents.git",
+        "ruta": "plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add wshobson/agents --skill nodejs-backend-patterns",
+        "comandos": [
+          ["npx", "skills", "add", "wshobson/agents", "--skill", "nodejs-backend-patterns"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "nodejs-best-practices",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills.git",
+        "ruta": "skills/nodejs-best-practices/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add sickn33/agentic-awesome-skills --skill nodejs-best-practices",
+        "comandos": [
+          ["npx", "skills", "add", "sickn33/agentic-awesome-skills", "--skill", "nodejs-best-practices"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "nuxt",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills.git",
+        "ruta": "skills/nuxt/SKILL.md",
+        "autor": "Anthony Fu",
+        "version": "2026.9.25"
+      },
+      "instalar": {
+        "pista": "npx skills add antfu/skills --skill nuxt",
+        "comandos": [
+          ["npx", "skills", "add", "antfu/skills", "--skill", "nuxt"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "orca-cli",
+      "donde": ["~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca.git",
+        "ruta": "skills/orca-cli/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add stablyai/orca --skill orca-cli",
+        "comandos": [
+          ["npx", "skills", "add", "stablyai/orca", "--skill", "orca-cli"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "orca-computer-use",
+      "donde": ["~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "detalle": "origen desconocido"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "orchestration",
+      "donde": ["~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca.git",
+        "ruta": "skills/orchestration/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add stablyai/orca --skill orchestration",
+        "comandos": [
+          ["npx", "skills", "add", "stablyai/orca", "--skill", "orchestration"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "oxlint",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "delexw/claude-code-misc",
+        "url": "https://github.com/delexw/claude-code-misc.git",
+        "ruta": "skills/oxlint/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add delexw/claude-code-misc --skill oxlint",
+        "comandos": [
+          ["npx", "skills", "add", "delexw/claude-code-misc", "--skill", "oxlint"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "pdf",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "playwright",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.1"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "playwright-best-practices",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "currents-dev/playwright-best-practices-skill",
+        "url": "https://github.com/currents-dev/playwright-best-practices-skill.git",
+        "ruta": "playwright-best-practices/SKILL.md",
+        "autor": "currents.dev",
+        "version": "1.2"
+      },
+      "instalar": {
+        "pista": "npx skills add currents-dev/playwright-best-practices-skill --skill playwright-best-practices",
+        "comandos": [
+          ["npx", "skills", "add", "currents-dev/playwright-best-practices-skill", "--skill", "playwright-best-practices"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "pptx",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "pytest",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "rdd-defect-workflow",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "react-19",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "react-native",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "responsive-design",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "wshobson/agents",
+        "url": "https://github.com/wshobson/agents.git",
+        "ruta": "plugins/ui-design/skills/responsive-design/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add wshobson/agents --skill responsive-design",
+        "comandos": [
+          ["npx", "skills", "add", "wshobson/agents", "--skill", "responsive-design"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "skill-creator",
+      "donde": ["~/.claude/skills", "~/.agents/skills", "~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "skill-improver",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "skill-registry",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "spring-boot-3",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "diegnghrmr",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "tailwind-4",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.1"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "tailwind-css-patterns",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "giuseppe-trisciuoglio/developer-kit",
+        "url": "https://github.com/giuseppe-trisciuoglio/developer-kit.git",
+        "ruta": "plugins/developer-kit-typescript/skills/tailwind-css-patterns/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add giuseppe-trisciuoglio/developer-kit --skill tailwind-css-patterns",
+        "comandos": [
+          ["npx", "skills", "add", "giuseppe-trisciuoglio/developer-kit", "--skill", "tailwind-css-patterns"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "typescript",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "typescript-advanced-types",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "wshobson/agents",
+        "url": "https://github.com/wshobson/agents.git",
+        "ruta": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add wshobson/agents --skill typescript-advanced-types",
+        "comandos": [
+          ["npx", "skills", "add", "wshobson/agents", "--skill", "typescript-advanced-types"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vercel-composition-patterns",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "ruta": "skills/composition-patterns/SKILL.md",
+        "autor": "vercel",
+        "version": "1.0.0"
+      },
+      "instalar": {
+        "pista": "npx skills add vercel-labs/agent-skills --skill composition-patterns",
+        "comandos": [
+          ["npx", "skills", "add", "vercel-labs/agent-skills", "--skill", "composition-patterns"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vercel-react-best-practices",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "vercel-labs/agent-skills",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "ruta": "skills/react-best-practices/SKILL.md",
+        "autor": "vercel",
+        "version": "1.0.0"
+      },
+      "instalar": {
+        "pista": "npx skills add vercel-labs/agent-skills --skill react-best-practices",
+        "comandos": [
+          ["npx", "skills", "add", "vercel-labs/agent-skills", "--skill", "react-best-practices"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vite",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills.git",
+        "ruta": "skills/vite/SKILL.md",
+        "autor": "Anthony Fu",
+        "version": "2026.9.25"
+      },
+      "instalar": {
+        "pista": "npx skills add antfu/skills --skill vite",
+        "comandos": [
+          ["npx", "skills", "add", "antfu/skills", "--skill", "vite"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vitest",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills.git",
+        "ruta": "skills/vitest/SKILL.md",
+        "autor": "Anthony Fu",
+        "version": "2026.10.23"
+      },
+      "instalar": {
+        "pista": "npx skills add antfu/skills --skill vitest",
+        "comandos": [
+          ["npx", "skills", "add", "antfu/skills", "--skill", "vitest"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vue",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "antfu/skills",
+        "url": "https://github.com/antfu/skills.git",
+        "ruta": "skills/vue/SKILL.md",
+        "autor": "Anthony Fu",
+        "version": "2026.9.25"
+      },
+      "instalar": {
+        "pista": "npx skills add antfu/skills --skill vue",
+        "comandos": [
+          ["npx", "skills", "add", "antfu/skills", "--skill", "vue"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vue-best-practices",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "vuejs-ai/skills",
+        "url": "https://github.com/vuejs-ai/skills.git",
+        "ruta": "skills/vue-best-practices/SKILL.md",
+        "autor": "github.com/vuejs-ai",
+        "version": "19.1.0"
+      },
+      "instalar": {
+        "pista": "npx skills add vuejs-ai/skills --skill vue-best-practices",
+        "comandos": [
+          ["npx", "skills", "add", "vuejs-ai/skills", "--skill", "vue-best-practices"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vue-debug-guides",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "vuejs-ai/skills",
+        "url": "https://github.com/vuejs-ai/skills.git",
+        "ruta": "skills/vue-debug-guides/SKILL.md",
+        "autor": "github.com/vuejs-ai",
+        "version": "19.0.1"
+      },
+      "instalar": {
+        "pista": "npx skills add vuejs-ai/skills --skill vue-debug-guides",
+        "comandos": [
+          ["npx", "skills", "add", "vuejs-ai/skills", "--skill", "vue-debug-guides"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "vue-pinia-best-practices",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "vuejs-ai/skills",
+        "url": "https://github.com/vuejs-ai/skills.git",
+        "ruta": "skills/vue-pinia-best-practices/SKILL.md",
+        "autor": "github.com/vuejs-ai",
+        "version": "1.0.0"
+      },
+      "instalar": {
+        "pista": "npx skills add vuejs-ai/skills --skill vue-pinia-best-practices",
+        "comandos": [
+          ["npx", "skills", "add", "vuejs-ai/skills", "--skill", "vue-pinia-best-practices"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "work-unit-commits",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "xlsx",
+      "donde": ["~/.claude/skills/synced"],
+      "origen": {
+        "fuente": "claude-sync",
+        "detalle": "Skill sincronizada desde tu cuenta de Claude (nube)"
+      },
+      "instalar": {
+        "pista": "manual: se sincroniza sola al iniciar sesion en Claude con tu cuenta",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "zod",
+      "donde": ["~/.claude/skills", "~/.agents/skills"],
+      "origen": {
+        "fuente": "skill-lock",
+        "repo": "pproenca/dot-skills",
+        "url": "https://github.com/pproenca/dot-skills.git",
+        "ruta": "skills/.curated/zod/SKILL.md"
+      },
+      "instalar": {
+        "pista": "npx skills add pproenca/dot-skills --skill zod",
+        "comandos": [
+          ["npx", "skills", "add", "pproenca/dot-skills", "--skill", "zod"]
+        ]
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "zod-4",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "skill",
+      "nombre": "zustand-5",
+      "donde": ["~/.claude/skills"],
+      "origen": {
+        "fuente": "frontmatter",
+        "autor": "gentleman-programming",
+        "version": "1.0"
+      },
+      "instalar": {
+        "pista": "manual: la instala y actualiza Gentle Shell (gentle-ai); no hace falta copiarla",
+        "comandos": []
+      }
+    },
+    {
+      "tipo": "plugin",
+      "nombre": "engram",
+      "donde": ["~/.claude/plugins"],
+      "origen": {
+        "fuente": "plugin",
+        "marketplace": "engram",
+        "repo": "Gentleman-Programming/engram",
+        "version": "0.1.12",
+        "commit": "fe02c8f8269bc58d080674217ee44ecf943eec2a"
+      },
+      "instalar": {
+        "pista": "/plugin marketplace add Gentleman-Programming/engram ; /plugin install engram@engram",
+        "comandos": [
+          ["claude", "plugin", "marketplace", "add", "Gentleman-Programming/engram"],
+          ["claude", "plugin", "install", "engram@engram"]
+        ]
+      },
+      "skills": ["memory"]
+    },
+    {
+      "tipo": "plugin",
+      "nombre": "postman",
+      "donde": ["~/.claude/plugins"],
+      "origen": {
+        "fuente": "plugin",
+        "marketplace": "claude-plugins-official",
+        "repo": "anthropics/claude-plugins-official",
+        "version": "2.5.0",
+        "commit": "d1f1cb9d0fba1c7442469fa68e14846ec966daf0"
+      },
+      "instalar": {
+        "pista": "/plugin marketplace add anthropics/claude-plugins-official ; /plugin install postman@claude-plugins-official",
+        "comandos": [
+          ["claude", "plugin", "marketplace", "add", "anthropics/claude-plugins-official"],
+          ["claude", "plugin", "install", "postman@claude-plugins-official"]
+        ]
+      },
+      "skills": ["ai-readiness", "api-discovery", "api-documentation", "api-engineer", "api-mocking", "api-monitoring", "api-simulation", "api-testing", "application-testing", "ci-integration", "cli-install", "collection-schema-v3", "datasets", "flows", "mcp-testing", "performance-testing", "postman-mcp-server", "variables", "webhook-testing", "workspaces"]
+    }
+  ]
+}

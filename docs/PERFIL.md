@@ -1,17 +1,16 @@
 # Perfil personal: llevar mi espacio de trabajo a otro equipo
 
-Hay dos repositorios que no se mezclan:
+El repositorio tiene dos partes que no se mezclan:
 
-- **El producto** (este repositorio: `herdr-app/`, `skills/`, `pi/`, `instalar.ps1`…): genérico, sin rutas, nombres de proyectos ni datos personales. Su revisión de fugas es estricta y falla si encuentra una carpeta `perfil/` con datos personales dentro.
-- **El perfil** (un repositorio aparte, por ejemplo [`gentle-herdr-walterion-perfil`](https://github.com/walterbzl/gentle-herdr-walterion-perfil)): el espacio de trabajo de quien lo publica —su configuración del flujo, sus reglas, sus skills propias y sus temas—, listo para instalarse en otro equipo con un solo comando. Es **público y genérico**: cualquiera puede clonarlo sin credenciales, y por eso nunca contiene nombres de empresa, de proyectos ni de personas, skills confidenciales, el usuario real de Windows, rutas absolutas del equipo de origen, secretos ni notas. Su exportación falla si encuentra alguno de esos nombres.
+- **El producto** (`herdr-app/`, `skills/`, `pi/`, `instalar.ps1`…): genérico, sin rutas, nombres de proyectos ni datos personales.
+- **El perfil** (la carpeta [`perfil/`](../perfil/) de este repositorio; el tuyo puede ser cualquier carpeta o `.zip`): el espacio de trabajo de quien lo publica —su configuración del flujo, sus reglas, sus skills propias y sus temas—, listo para instalarse en otro equipo con un solo comando. Es **público y genérico**: viaja dentro del repositorio público, y por eso nunca contiene nombres de empresa, de proyectos ni de personas, skills confidenciales, el usuario real de Windows, rutas absolutas del equipo de origen, secretos ni notas. `scripts\revisar-fugas.ps1` revisa `perfil/` con las mismas reglas estrictas que el producto y falla si encuentra alguno de esos datos.
 
 ```powershell
-# en el equipo nuevo: 1) instala el producto, 2) aplica el perfil (carpeta clonada o .zip) con la carpeta donde clonarás tus proyectos
-git clone https://github.com/walterbzl/gentle-herdr-walterion-perfil C:\perfiles\mi-perfil
-.\instalar.ps1 -Perfil C:\perfiles\mi-perfil -Proyectos D:\proyectos
+# en el equipo nuevo: 1) clona el repositorio e instala el producto, 2) aplica el perfil con la carpeta donde clonarás tus proyectos
+.\instalar.ps1 -Perfil .\perfil -Proyectos D:\proyectos
 ```
 
-`-Perfil` acepta la carpeta del repositorio de perfil (con `perfil.json` en su raíz), un `.zip` de esa carpeta y también el `.zip` que descarga GitHub (trae una sola carpeta dentro: se entra sola). El README, el manifiesto y `.git` del repositorio de perfil se ignoran.
+`-Perfil` acepta una carpeta de perfil (con `perfil.json` en su raíz, como `perfil\`), un `.zip` de esa carpeta y también un `.zip` que traiga una sola carpeta dentro (se entra sola). El README, el manifiesto y `.git` del perfil se ignoran.
 
 > **Seguridad.** El instalador **nunca aplica** secretos ni estado aunque vengan en el perfil: `.env*`, `auth.json`, `shared.json`, claves (`*.pem`, `*.key`, `id_rsa*`), telemetría, `tabs.json`, `view.json` y `window(s).json`. Las **notas no viajan nunca**: son personales de cada equipo y el instalador las ignora aunque aparezcan (`data\notas`).
 
@@ -21,10 +20,10 @@ git clone https://github.com/walterbzl/gentle-herdr-walterion-perfil C:\perfiles
 2. Lee la lista de **skills de terceros** que imprime al final y reinstálalas: a mano o con `-InstalarTerceros`.
 3. Comprueba: `flujo\flujo.json` tiene tus valores con las rutas nuevas, tus reglas están en `flujo\reglas` y las skills propias en `~\.claude\skills` y `~\.agents\skills`.
 
-## Qué trae el repositorio de perfil
+## Qué trae la carpeta `perfil/`
 
 ```text
-<repositorio de perfil>/
+perfil/
 ├─ README.md                      qué es: un perfil público y genérico para `instalar.ps1 -Perfil`
 ├─ MANIFIESTO.sha256              hash de cada archivo
 ├─ perfil.json                    versión y variables
@@ -135,7 +134,7 @@ Todo archivo que el perfil reemplaza se **respalda** y queda en el manifiesto: `
 
 ## Hacer tu propio perfil
 
-La herramienta que genera el repositorio de perfil (`flujo\exportar-perfil.ps1 -Destino <carpeta>`, en cualquier carpeta; `-Forzar` para regenerarla) vive en la carpeta de Herdr del autor y no forma parte del producto. Tu perfil puede ser una carpeta (o un `.zip` con ella) con el mismo formato; todo es opcional y solo se aplica lo que exista. Además de lo de arriba, admite estas piezas:
+La herramienta que genera el perfil (`flujo\exportar-perfil.ps1 -Destino <carpeta>`, en cualquier carpeta; `-Forzar` para regenerarla) vive en la carpeta de Herdr del autor y no forma parte del producto; su resultado se copia a `perfil/` y pasa `scripts\revisar-fugas.ps1` antes del commit. Tu perfil puede ser una carpeta (o un `.zip` con ella) con el mismo formato; todo es opcional y solo se aplica lo que exista. Además de lo de arriba, admite estas piezas:
 
 ```text
 mi-perfil/
@@ -178,7 +177,7 @@ Se aplica primero la regla más larga; una ruta que no coincide con ninguna no s
 
 ## Checklist
 
-- [ ] El repositorio de perfil no contiene el usuario real, rutas absolutas del equipo de origen ni secretos, ni nombres de empresa, de proyectos o de personas (la revisión de fugas de la exportación lo comprueba y falla si no).
+- [ ] `perfil/` no contiene el usuario real, rutas absolutas del equipo de origen ni secretos, ni nombres de empresa, de proyectos o de personas (`scripts\revisar-fugas.ps1` lo comprueba y falla si no).
 - [ ] `REVISION-SKILLS.md` está revisado: lo dudoso quedó redactado.
 - [ ] En el equipo nuevo: `-Proyectos` es la carpeta donde clonarás tus proyectos.
 - [ ] Tras instalar, `flujo\flujo.json` apunta a rutas que existen (el instalador avisa de las que no).
