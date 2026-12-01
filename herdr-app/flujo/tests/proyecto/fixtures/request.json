@@ -1,0 +1,919 @@
+{
+ "name": "request",
+ "dist-tags": {
+  "latest": "2.88.2"
+ },
+ "versions": {
+  "2.76.0": {
+   "name": "request",
+   "version": "2.76.0",
+   "dependencies": {
+    "qs": "~6.3.0",
+    "aws4": "^1.2.1",
+    "hawk": "~3.1.3",
+    "extend": "~3.0.0",
+    "caseless": "~0.11.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.6.0",
+    "form-data": "~2.1.1",
+    "node-uuid": "~1.4.7",
+    "mime-types": "~2.1.7",
+    "oauth-sign": "~0.8.1",
+    "stringstream": "~0.0.4",
+    "tough-cookie": "~2.3.0",
+    "tunnel-agent": "~0.4.1",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~2.0.6",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.1.0",
+    "combined-stream": "~1.0.5",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.4.0",
+    "eslint": "^2.5.3",
+    "rimraf": "^2.2.8",
+    "codecov": "^1.0.1",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "be44505afef70360a0436955106be3945d95560e",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.76.0.tgz",
+    "integrity": "sha512-oAqKWlLKtLtHlLa/dxjQ0Q03rXvGeNd4Kdj63cIbxmi2VulqWTuccD5V8a7GtI3QjtJ9294dltpp4PMBokIsww==",
+    "signatures": [
+     {
+      "sig": "MEYCIQCKaJRpo4O7ZHB0AHkfXYRE2gt9GJYR/zVuwGn08VZiEgIhAOtO3otFfDBKx3gmK9gjVh2Jz1+BuRRNaYhZGU28QTdA",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">=0.8.0"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.77.0": {
+   "name": "request",
+   "version": "2.77.0",
+   "dependencies": {
+    "qs": "~6.3.0",
+    "aws4": "^1.2.1",
+    "hawk": "~3.1.3",
+    "extend": "~3.0.0",
+    "caseless": "~0.11.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.6.0",
+    "form-data": "~2.1.1",
+    "node-uuid": "~1.4.7",
+    "mime-types": "~2.1.7",
+    "oauth-sign": "~0.8.1",
+    "stringstream": "~0.0.4",
+    "tough-cookie": "~2.3.0",
+    "tunnel-agent": "~0.4.1",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~2.0.6",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.1.0",
+    "combined-stream": "~1.0.5",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.4.0",
+    "eslint": "^2.5.3",
+    "rimraf": "^2.2.8",
+    "codecov": "^1.0.1",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "2b00d82030ededcc97089ffa5d8810a9c2aa314b",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.77.0.tgz",
+    "integrity": "sha512-7mwEakHB+//oEb7f8cvfI4/5w10rp5DTcHYrGMzyqGMlIqwCsjFIKw3kTZTpH44y4SbeWJEqjhlawy31bpuuBg==",
+    "signatures": [
+     {
+      "sig": "MEUCIQCW3p++p+3MylLd5pvTGZpS21pSU8mLcfDYfn+1OfKITwIgfg733NHQ9F3JUj3/AD8XodPxyVq5Df7bO3cSiLMaWfs=",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.78.0": {
+   "name": "request",
+   "version": "2.78.0",
+   "dependencies": {
+    "qs": "~6.3.0",
+    "aws4": "^1.2.1",
+    "hawk": "~3.1.3",
+    "extend": "~3.0.0",
+    "caseless": "~0.11.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.6.0",
+    "form-data": "~2.1.1",
+    "node-uuid": "~1.4.7",
+    "mime-types": "~2.1.7",
+    "oauth-sign": "~0.8.1",
+    "stringstream": "~0.0.4",
+    "tough-cookie": "~2.3.0",
+    "tunnel-agent": "~0.4.1",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~2.0.6",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.1.0",
+    "combined-stream": "~1.0.5",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.4.0",
+    "eslint": "^2.5.3",
+    "rimraf": "^2.2.8",
+    "codecov": "^1.0.1",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "e1c8dec346e1c81923b24acdb337f11decabe9cc",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.78.0.tgz",
+    "integrity": "sha512-ui0hctTyP0uRKj6TYbl9t5+JJ8heIIuzsEJtKpfzSlWWEVKG9zisEs3djAbw6UXXR3vKNA5k9MnN0IpsEWrksA==",
+    "signatures": [
+     {
+      "sig": "MEYCIQCwk6ToVJcRGUF+yvW2SfGENyEQzRJduAJSoah+jYef8QIhAMpWw576jBMOl6KpAJd7RtMglADP9KJaY2xGhy/JpME6",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.79.0": {
+   "name": "request",
+   "version": "2.79.0",
+   "dependencies": {
+    "qs": "~6.3.0",
+    "aws4": "^1.2.1",
+    "hawk": "~3.1.3",
+    "uuid": "^3.0.0",
+    "extend": "~3.0.0",
+    "caseless": "~0.11.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.6.0",
+    "form-data": "~2.1.1",
+    "mime-types": "~2.1.7",
+    "oauth-sign": "~0.8.1",
+    "stringstream": "~0.0.4",
+    "tough-cookie": "~2.3.0",
+    "tunnel-agent": "~0.4.1",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~2.0.6",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.1.0",
+    "combined-stream": "~1.0.5",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "eslint": "^2.5.3",
+    "rimraf": "^2.2.8",
+    "codecov": "^1.0.1",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "4dfe5bf6be8b8cdc37fcf93e04b65577722710de",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.79.0.tgz",
+    "integrity": "sha512-e7MIJshe1eZAmRqg4ryaO0N9G0fs+/gpDe5FlbnIFy6zZznRSwdRFrLp63if0Yt43vrI5wowOqHv1qJdVocdOQ==",
+    "signatures": [
+     {
+      "sig": "MEUCIFP15AFZnuzE88zO9aWw4GfHwYBHXHPzQ2nSRT+ION0jAiEA+uTbuNuwGhThhWnPdk6tTsMjMjHC5QwYqpsmoYG+gHM=",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.80.0": {
+   "name": "request",
+   "version": "2.80.0",
+   "dependencies": {
+    "qs": "~6.3.0",
+    "aws4": "^1.2.1",
+    "hawk": "~3.1.3",
+    "uuid": "^3.0.0",
+    "extend": "~3.0.0",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.6.0",
+    "form-data": "~2.1.1",
+    "mime-types": "~2.1.7",
+    "oauth-sign": "~0.8.1",
+    "stringstream": "~0.0.4",
+    "tough-cookie": "~2.3.0",
+    "tunnel-agent": "~0.4.1",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~4.2.0",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.1.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^0.2.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "eslint": "^2.5.3",
+    "rimraf": "^2.2.8",
+    "codecov": "^1.0.1",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "8cc162d76d79381cdefdd3505d76b80b60589bd0",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.80.0.tgz",
+    "integrity": "sha512-js3h8XcQ/6zNNyhnnbpF6RVZixLxIkJUcMHr3k/t7NkBW4NOo2/k5olseL8gCtIcqaugPGsiGpJvsc5OQN3Xrw==",
+    "signatures": [
+     {
+      "sig": "MEQCIAqLrhk26Yoajf22Sqc0GF7zPu6fdjTXQhAEk+cGYp83AiAvGU/EPC+8tNVWzLYbQ9sybQT3HVjDkITtraRQ96n8nw==",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.81.0": {
+   "name": "request",
+   "version": "2.81.0",
+   "dependencies": {
+    "qs": "~6.4.0",
+    "aws4": "^1.2.1",
+    "hawk": "~3.1.3",
+    "uuid": "^3.0.0",
+    "extend": "~3.0.0",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.6.0",
+    "form-data": "~2.1.1",
+    "mime-types": "~2.1.7",
+    "oauth-sign": "~0.8.1",
+    "safe-buffer": "^5.0.1",
+    "stringstream": "~0.0.4",
+    "tough-cookie": "~2.3.0",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~4.2.1",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.1.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^0.2.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "eslint": "^2.5.3",
+    "rimraf": "^2.2.8",
+    "codecov": "^1.0.1",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "c6928946a0e06c5f8d6f8a9333469ffda46298a0",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.81.0.tgz",
+    "integrity": "sha512-IZnsR7voF0miGSu29EXPRgPTuEsI/+aibNSBbN1pplrfartF5wDYGADz3iD9vmBVf2r00rckWZf8BtS5kk7Niw==",
+    "signatures": [
+     {
+      "sig": "MEYCIQCI7lFyGWcxdAw6GBweX8bP1MIRTtv0+M3nASmonLUxaQIhAKSOn6XZN3DI/eAjMnSyJ5ciSgxav/1poUkoqs4nJBne",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.82.0": {
+   "name": "request",
+   "version": "2.82.0",
+   "dependencies": {
+    "qs": "~6.5.1",
+    "aws4": "^1.6.0",
+    "hawk": "~6.0.2",
+    "uuid": "^3.1.0",
+    "extend": "~3.0.1",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.1",
+    "mime-types": "~2.1.17",
+    "oauth-sign": "~0.8.2",
+    "safe-buffer": "^5.1.1",
+    "stringstream": "~0.0.5",
+    "tough-cookie": "~2.3.2",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.0.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^2.0.2",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "2ba8a92cd7ac45660ea2b10a53ae67cd247516ea",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.82.0.tgz",
+    "integrity": "sha512-/QWqfmyTfQ4OYs6EhB1h2wQsX9ZxbuNePCvCm0Mdz/mxw73mjdg0D4QdIl0TQBFs35CZmMXLjk0iCGK395CUDg==",
+    "signatures": [
+     {
+      "sig": "MEUCIBCBGWaR5ZJthc6zq3d8eX7Ree/ESJxmlvH7angRD/2MAiEAywLfTIGIPjEeFfGt75rm2G+Hkj1GfYRB2+FDz8Ge6fg=",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.83.0": {
+   "name": "request",
+   "version": "2.83.0",
+   "dependencies": {
+    "qs": "~6.5.1",
+    "aws4": "^1.6.0",
+    "hawk": "~6.0.2",
+    "uuid": "^3.1.0",
+    "extend": "~3.0.1",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.1",
+    "mime-types": "~2.1.17",
+    "oauth-sign": "~0.8.2",
+    "safe-buffer": "^5.1.1",
+    "stringstream": "~0.0.5",
+    "tough-cookie": "~2.3.3",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.0.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^2.0.2",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "ca0b65da02ed62935887808e6f510381034e3356",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.83.0.tgz",
+    "integrity": "sha512-lR3gD69osqm6EYLk9wB/G1W/laGWjzH90t1vEa2xuxHD5KUrSzp9pUSfTm+YC5Nxt2T8nMPEvKlhbQayU7bgFw==",
+    "signatures": [
+     {
+      "sig": "MEUCIQDCyesl0W5YuP4xMmWDYDzPEtqUtoMQFGg2kd7/GUYdDwIgUjA1YL2edjFiCC1y6srmYOrS00TgxL4eG4N98yyhzQg=",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ]
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.84.0": {
+   "name": "request",
+   "version": "2.84.0",
+   "dependencies": {
+    "qs": "~6.5.1",
+    "aws4": "^1.6.0",
+    "hawk": "~7.0.7",
+    "uuid": "^3.1.0",
+    "extend": "~3.0.1",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.1",
+    "mime-types": "~2.1.17",
+    "oauth-sign": "~0.8.2",
+    "safe-buffer": "^5.1.1",
+    "stringstream": "~0.0.5",
+    "tough-cookie": "~2.3.3",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.0.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^2.0.2",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "59ca54a18663d7986aa37dbe4632aa8ada3a467f",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.84.0.tgz",
+    "fileCount": 16,
+    "integrity": "sha512-+arBW9+9rg/X6TeMxseqWVdPF1AT3KQ7cEEC4mmkdrbC6pQ6m7+iKzfU6vZ21cBD0MbygN2sn15PzwlLkZ2xpw==",
+    "signatures": [
+     {
+      "sig": "MEYCIQD9mXUVwxqnxyf0zrQSorsAOFkTBNrCO59JxGacwkHEzwIhANqc4hWxvqB+5EMkcR/5zrlJXYgwEWG1N7yZje8H+ZXR",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "unpackedSize": 203664
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.85.0": {
+   "name": "request",
+   "version": "2.85.0",
+   "dependencies": {
+    "qs": "~6.5.1",
+    "aws4": "^1.6.0",
+    "hawk": "~6.0.2",
+    "uuid": "^3.1.0",
+    "extend": "~3.0.1",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.1",
+    "mime-types": "~2.1.17",
+    "oauth-sign": "~0.8.2",
+    "safe-buffer": "^5.1.1",
+    "stringstream": "~0.0.5",
+    "tough-cookie": "~2.3.3",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.0.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^2.0.2",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "5a03615a47c61420b3eb99b7dba204f83603e1fa",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.85.0.tgz",
+    "fileCount": 16,
+    "integrity": "sha512-8H7Ehijd4js+s6wuVPLjwORxD4zeuyjYugprdOXlPSqaApmL/QOy+EB/beICHVCHkGMKNh5rvihb5ov+IDw4mg==",
+    "signatures": [
+     {
+      "sig": "MEUCIQCZhZNpjAiXiiWCUQ9uwM0TsXsKoEVMccPkdq4mVhGyygIgJXPdnb8zz1oyi39aGDJ/K/9eTXbzw6QwYXuwQoCp1Lc=",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "unpackedSize": 203792
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.86.0": {
+   "name": "request",
+   "version": "2.86.0",
+   "dependencies": {
+    "qs": "~6.5.1",
+    "aws4": "^1.6.0",
+    "hawk": "~6.0.2",
+    "uuid": "^3.1.0",
+    "extend": "~3.0.1",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.1",
+    "mime-types": "~2.1.17",
+    "oauth-sign": "~0.8.2",
+    "safe-buffer": "^5.1.1",
+    "tough-cookie": "~2.3.3",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.0.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^2.0.2",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "2b9497f449b0a32654c081a5cf426bbfb5bf5b69",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.86.0.tgz",
+    "fileCount": 16,
+    "integrity": "sha512-BQZih67o9r+Ys94tcIW4S7Uu8pthjrQVxhsZ/weOwHbDfACxvIyvnAbzFQxjy1jMtvFSzv5zf4my6cZsJBbVzw==",
+    "signatures": [
+     {
+      "sig": "MEQCIHUguJal/cBLZgg4aMw0e3Xw5qLgvrLWDmEQhw0asL99AiBuNFDzzd67m2C81oPJ/ZWnbMalKWLJEKkpnX1CZHc/Qw==",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "unpackedSize": 203776,
+    "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJa+s08CRA9TVsSAnZWagAAbbkP/3c/1i/9l1U9DZKqfTL1\nv0mY8Dlvq/wuz8+4+IJiSTbenEK2SKuqbs1WxfLd8waekoaOWfHchodvFNQk\n2kpRvx9xq8GxNKZHty+VerGMGz9BDRl8LdeaenXBaChTCtFOc38xTf4ALwGJ\nZchyVJwij1aP9gHkY1oBsJdwh4VDrPNh3YT1IS90ExhaJ0GZI8Tx5t5i7xj6\npHwHcXh427BKyzOOe79YvyhVsORrQ+5RXYhzBiI+sLtKAsEhyi9Uu2D98YZw\nGJo4BFRltxooP1Zn3CDj+7sQZnQHK3Cr1gYS301RScVB54BMWvB+z1DHt/89\n8mOxrBMUa5/XmyD1sHwsgn7uiDMONx1ZtqOWy9q9Q9El+9pOlRKVZGbagnC/\nKKpFciZgcWbbKIC+MLjXlkREFTLr14NNd1a4C8tbBNucR3RMpPkPfUY0K86N\n0/QgEkYt1+Y+X0zdHtrah9SaOXTnDY3OQDqE8lY35zflf3iyeRjY1JvFZBH0\nZu/elUyGc3Uq7Kx1+mE3LJwbyIqiUbheH0yb8qPrwUjqbXORP09QOJiX5Z7b\naJTZV/L0qi7nt19W79wazRX9fbbJPmaToBCmWv9ghhcFXIKbmfmkRX+ntudb\n8EbEY0yF1Zl/Y3XAaHKG+tE3NkHeIIRjk8SGs2Vz+sU5JifMLoNNta43GkQN\neNGu\r\n=2QBw\r\n-----END PGP SIGNATURE-----\r\n"
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.87.0": {
+   "name": "request",
+   "version": "2.87.0",
+   "dependencies": {
+    "qs": "~6.5.1",
+    "aws4": "^1.6.0",
+    "uuid": "^3.1.0",
+    "extend": "~3.0.1",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.1",
+    "mime-types": "~2.1.17",
+    "oauth-sign": "~0.8.2",
+    "safe-buffer": "^5.1.1",
+    "tough-cookie": "~2.3.3",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.0.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.5",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^1.1.1",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^2.0.2",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^2.11.4",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "32f00235cd08d482b4d0d68db93a829c0ed5756e",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.87.0.tgz",
+    "fileCount": 17,
+    "integrity": "sha512-fcogkm7Az5bsS6Sl0sibkbhcKsnyon/jV1kF3ajGmF0c8HrttdKTPRT9hieOaQHA5HEq6r8OyWOo/o781C1tNw==",
+    "signatures": [
+     {
+      "sig": "MEQCIByUW0qUVouvpNZ5ek8rVDna2dO1N4Xy1GvU7BM69g59AiBuEs6tld7FIQJo8spzlrqcp7q067w7+zqa8wE6RhRn7Q==",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "unpackedSize": 206652,
+    "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbAnapCRA9TVsSAnZWagAAn44P/3RyMkTB2JOuitF4Ar5t\nkc2Ma4HuCxaiFpI/2sXHN/kzYm1Vsv0W4PGeyIxPqnKu99zbUGdVPi27lfDU\nmWADUxX0ujUH5L/BoivUi/sMGvroKGMrwhO2DZlVHdfl6y6dMLyqQ7XLT7EH\nu5VJCGbmBnWfrL3ZjvHoIXOW7byAXHXoNBD85cX3s4J+wOQ7ZiWoCjfM9/9G\nSbQPYO+Ji5UNT6706DTh+doBuI9fXsdugh/9gPMGvpm9leYQ2r8KRAisuENj\nZvYwBcTq8PPtdHvwT6dKIe/HYm6IwI+f3U7rVcHjHvwb4a9RmU5jPmIqwM5v\nEj5GqFq18aoRsQkv0ktOnGBMBoklx867F2rdQZjXd+GrMzbWBAQjYpFui/pK\nlWLRz5G4FL8O7wYbGHgXYOwfkP1am5guF6FOvfq2i5ajK6gIz5JG9Ln0RUYk\nKVqfMGYWbKvt1UQCaAHqjfyq1TvMS1rrouQeJtmhbf3RqAXecw1LbZsA6SxT\n+EmP28zEcmJuuo77v6y06g4XZZ1snmGnlEx4NfweGuMtRJmTGo/mUO7aGLmx\nK2oNJGLf2TJpTPSnmysglUirr5D0RZ/mmvfmrWqxWsD+Jyngks0gD47BjCcZ\nrmUcaFslqAcNV2iY2mASr8Dts/vZfchcUSxCkHhAN7As4EsBv07ziDVlS2AR\n/gk2\r\n=6VhQ\r\n-----END PGP SIGNATURE-----\r\n"
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.88.0": {
+   "name": "request",
+   "version": "2.88.0",
+   "dependencies": {
+    "qs": "~6.5.2",
+    "aws4": "^1.8.0",
+    "uuid": "^3.3.2",
+    "extend": "~3.0.2",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.2",
+    "mime-types": "~2.1.19",
+    "oauth-sign": "~0.9.0",
+    "safe-buffer": "^5.1.2",
+    "tough-cookie": "~2.4.3",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.1.0",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.6",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "tape": "^4.6.0",
+    "karma": "^3.0.0",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^3.0.4",
+    "bluebird": "^3.2.1",
+    "istanbul": "^0.4.0",
+    "standard": "^9.0.0",
+    "coveralls": "^3.0.2",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "9c2fca4f7d35b592efe57c7f0a55e81052124fef",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.88.0.tgz",
+    "fileCount": 17,
+    "integrity": "sha512-NAqBSrijGLZdM0WZNsInLJpkJokL72XYjUpnB0iwsRgxh7dB6COrHnTBNwN0E+lHDAJzu7kLAkDeY08z2/A0hg==",
+    "signatures": [
+     {
+      "sig": "MEYCIQCHVFoYUkIMyk75VggkcxvjasHT4hGrHsQ6/nPzknNjjwIhAMZ5luEIDrX4IKaZrB3mJoAy8rdu/3ofu7tjHQAY/qE4",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "unpackedSize": 206894,
+    "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbbbzLCRA9TVsSAnZWagAAhRcP/0ha56tDuCS2+dVHAMCZ\ngQLIBd2yWuZImcDNxU6k30tNhKWfzxannP+vsAFV+qRvP2pUnE7hG6Zx8OLL\nm1kck/YWtBuSCrhYb402bTSKRUCbhWdW0+ytYfDsgDkskKtY85SFtr3hauOm\nmeBkpSLiwu2EosMzjxY8jntyYPDOIK9tXTYe/Lm6ZMx40CGZo5mlS4mktfXF\n/HVfP+zjp4Gr/wBqfArJmuBKWozuKxorsHbjuRvcaQ6hDPW47mhbDFaPhWo0\n4/3u1w9enypd4LvHpVCcbKM3OdYGIcWCiy7YvJSjZHkNAR1G7yhUnLh3jQBh\nS5j4Iuif3ph6IO6DwCHFvkXzHYM5lasdJT0nXtJiF6+XUJIQtpsIDs6B3jwR\naxTE8u1BqWFq4AyHQ6xzGro/Wrn7toDuqWlsKbBeX7qFFrCYz3rYTWrM4ghH\nB57PgOQsPPn5y2Y8gRPFdQJzEs38xdFaZNWwrQUr+ZDA/yM3My9SEWr3ZcOc\ndBsYb6AH4GMHinFM6ktHpmQB7AwY+lKzY3BU3NzvN0ZwuHtg8YtdEF+NMXhG\n3NnykA8h88Oy5P4m7emNm0DJj3J1lmMd26SQybPrXta1gBFPtuvyXpM7K6HM\nQzfagTktQNzxCT8pE8voz9z2eDnZMbXkSx2RT7ejZbHdkphTfw4riRQ97hpF\niSWD\r\n=3tmo\r\n-----END PGP SIGNATURE-----\r\n"
+   },
+   "engines": {
+    "node": ">= 4"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  },
+  "2.88.2": {
+   "name": "request",
+   "version": "2.88.2",
+   "dependencies": {
+    "qs": "~6.5.2",
+    "aws4": "^1.8.0",
+    "uuid": "^3.3.2",
+    "extend": "~3.0.2",
+    "caseless": "~0.12.0",
+    "isstream": "~0.1.2",
+    "aws-sign2": "~0.7.0",
+    "form-data": "~2.3.2",
+    "mime-types": "~2.1.19",
+    "oauth-sign": "~0.9.0",
+    "safe-buffer": "^5.1.2",
+    "tough-cookie": "~2.5.0",
+    "tunnel-agent": "^0.6.0",
+    "forever-agent": "~0.6.1",
+    "har-validator": "~5.1.3",
+    "is-typedarray": "~1.0.0",
+    "http-signature": "~1.2.0",
+    "combined-stream": "~1.0.6",
+    "performance-now": "^2.1.0",
+    "json-stringify-safe": "~5.0.1"
+   },
+   "devDependencies": {
+    "nyc": "^14.1.1",
+    "tape": "^4.6.0",
+    "karma": "^3.0.0",
+    "taper": "^0.5.0",
+    "rimraf": "^2.2.8",
+    "codecov": "^3.0.4",
+    "bluebird": "^3.2.1",
+    "standard": "^9.0.0",
+    "coveralls": "^3.0.2",
+    "karma-cli": "^1.0.0",
+    "karma-tap": "^3.0.1",
+    "browserify": "^13.0.1",
+    "buffer-equal": "^1.0.0",
+    "function-bind": "^1.0.2",
+    "karma-coverage": "^1.0.0",
+    "server-destroy": "^1.0.1",
+    "karma-browserify": "^5.0.1",
+    "phantomjs-prebuilt": "^2.1.3",
+    "browserify-istanbul": "^2.0.0",
+    "karma-phantomjs-launcher": "^1.0.0"
+   },
+   "dist": {
+    "shasum": "d73c918731cb5a87da047e207234146f664d12b3",
+    "tarball": "https://registry.npmjs.org/request/-/request-2.88.2.tgz",
+    "fileCount": 17,
+    "integrity": "sha512-MsvtOrfG9ZcrOwAW+Qi+F6HbD0CWXEh9ou77uOb7FM2WPhwT7smM833PzanhJLsgXjN89Ir6V2PczXNnMpwKhw==",
+    "signatures": [
+     {
+      "sig": "MEQCIFj6xTRl6fMJKw6ARRHIknwsRjtcirXlYWkzpg0kVEPYAiBsTXEj1GF7e9LdNxMAnxRMGbWnCOmuv+VsNPXr9ynwnA==",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "unpackedSize": 209281,
+    "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeQtfYCRA9TVsSAnZWagAA59oQAJLH1NJl5fM1Km3ck/W2\ncmx/3u1fgojd4MKqWSnmykUMoEAQ6qEDQ0/WVDbCkRRtynWTA8ZPdD4pIKUk\nBcfmlibHMAy4HGDIXS+fIM7jVO8vqfVefTkOPUtsDjEvGZxE4IwXN6PEhVaZ\nAQ6UaJbLUt3M3j5VbZCREXjhdq90tCqjmb/2NuuijTHScxexzzBbuBjfVqsO\nR2v/So/iaMQvJOOObiImdxZNzwwPZ5zDEFpfv3jGnG1m/Os93yNFrJ59cy0D\nMaphon1TVDrZRt7g0vn88TCIbl/bikiaa0OpTAgVtxXSkA15dcllmSsTbc5p\nfkHADrX8AdTqij9Qyir4p363UaTMfASJDLPsEDOO37zKNzt8Yzak5H+XE5oQ\ns+VF2DxTfUf0ODZBwswp+eXImmZsskkPU+Hgpw5pu9wt/vtJ/ZNupy3pIeAM\nr0gkqSNQctSUevhAcFM7dhzG2D5Htgh0905vkxE8Rio4VoD85ic/U3klAcD5\n6uWMKSDgBTgt7hb6A7npM5lqK5IK9kS4Ni9jKit/Fl7kDHpStj6w2y6tq0dj\nsoq0CB6NjGTte9/fB6Eo19DtUBlIt07LdGjqpEj0c1gYErl2Ho7JCM/hi9ha\nkhbLSs1EfH4QM2n71bUm2UGKRnXTtFexRJBzk2rScAll5N8P13eTEB879Lat\n+cyh\r\n=cj06\r\n-----END PGP SIGNATURE-----\r\n"
+   },
+   "engines": {
+    "node": ">= 6"
+   },
+   "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142"
+  }
+ },
+ "modified": "2026-11-16T13:52:33.894Z"
+}

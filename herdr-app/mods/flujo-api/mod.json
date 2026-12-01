@@ -1,0 +1,12 @@
+{
+  "place": "none",
+  "title": "API: endpoints y probador",
+  "palette": [
+    {
+      "title": "API: endpoints y probador",
+      "command": "es-tabs.api",
+      "group": "Flujo",
+      "words": "api endpoints rutas postman probador detector backend express hono"
+    }
+  ]
+}

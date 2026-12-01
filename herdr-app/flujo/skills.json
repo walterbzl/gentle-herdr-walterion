@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "_doc": [
+    "Fuentes de la ventana flotante «Skills (buscar, leer, copiar)» (mod flujo-skills, S15/C21). Editable; Actualizar vuelve a leerla.",
+    "path: ~ = carpeta de usuario; <active-gentle> = versions/<contenido de 'current'> de Gentle Shell (ver activeGentle); <project> = raíz del proyecto del panel enfocado (carpeta con .git hacia arriba, o el cwd).",
+    "Un segmento '*' en path se expande a las subcarpetas (p. ej. skills/synced/*).",
+    "kind skill: cada subcarpeta con SKILL.md es una entrada. recursive: busca SKILL.md hasta maxDepth niveles; parentName (comodín *) exige que la carpeta padre del SKILL.md se llame así.",
+    "kind agent: cada archivo .md de la carpeta es una entrada.",
+    "enabled false: la fuente queda apagada hasta activar su chip. exclude: nombres de carpeta/archivo (comodín *) que nunca se leen, además de los globales."
+  ],
+  "exclude": [".trash", "respaldos", "marketplaces", "node_modules", ".git", ".staging"],
+  "activeGentle": {
+    "home": "~/AppData/Local/gentle-shell",
+    "currentFile": "current",
+    "versionsDir": "versions"
+  },
+  "sources": [
+    { "id": "claude", "label": "Claude", "badge": "Claude" },
+    { "id": "claude-sync", "label": "Claude sync", "badge": "Claude sync" },
+    { "id": "agents", "label": "Agents", "badge": "Agents" },
+    { "id": "gentle", "label": "Gentle", "badge": "Gentle" },
+    { "id": "plugin", "label": "Plugin", "badge": "Plugin" },
+    { "id": "agente", "label": "Agente", "badge": "Agente" },
+    { "id": "proyecto", "label": "Proyecto", "badge": "Proyecto" },
+    { "id": "plugin-sync", "label": "Plugins sincronizados", "badge": "Plugin sync" }
+  ],
+  "roots": [
+    { "id": "claude", "label": "Claude", "source": "claude", "kind": "skill", "path": "~/.claude/skills", "enabled": true, "exclude": ["synced"] },
+    { "id": "claude-sync", "label": "Claude sync", "source": "claude-sync", "kind": "skill", "path": "~/.claude/skills/synced/*", "enabled": true, "exclude": [] },
+    { "id": "agents", "label": "Agents", "source": "agents", "kind": "skill", "path": "~/.agents/skills", "enabled": true, "exclude": [] },
+    { "id": "gentle", "label": "Gentle (gentle-pi activo)", "source": "gentle", "kind": "skill", "path": "<active-gentle>/node_modules/gentle-pi/skills", "enabled": true, "exclude": [] },
+    { "id": "plugin", "label": "Plugin (cache)", "source": "plugin", "kind": "skill", "path": "~/.claude/plugins/cache", "recursive": true, "maxDepth": 9, "parentName": "skills", "enabled": true, "exclude": [] },
+    { "id": "agente-claude", "label": "Agente Claude", "source": "agente", "kind": "agent", "path": "~/.claude/agents", "enabled": true, "exclude": [] },
+    { "id": "agente-gentle", "label": "Agente Gentle", "source": "agente", "kind": "agent", "path": "~/.gentle-shell/agent/agents", "enabled": true, "exclude": [] },
+    { "id": "proyecto-claude", "label": "Proyecto .claude", "source": "proyecto", "kind": "skill", "path": "<project>/.claude/skills", "enabled": true, "exclude": [] },
+    { "id": "proyecto-agents", "label": "Proyecto .agents", "source": "proyecto", "kind": "skill", "path": "<project>/.agents/skills", "enabled": true, "exclude": [] },
+    { "id": "plugin-sync", "label": "Plugins sincronizados", "source": "plugin-sync", "kind": "skill", "path": "~/.claude/plugins/synced", "recursive": true, "maxDepth": 9, "parentName": "*skills", "enabled": false, "exclude": [] }
+  ]
+}

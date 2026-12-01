@@ -1,0 +1,27 @@
+# Estado, copias y datos personales: nunca se versionan
+**/flujo/sesiones/
+**/flujo/tabs.json
+**/flujo/logs/
+**/flujo/api/
+**/flujo/proyecto/*.local.json
+**/flujo/proyecto/registry/
+**/data/
+shared.json
+view.json
+window.json
+windows.json
+settings.json
+gentle-herdr/
+*.bak
+*.bak-*
+# Secretos
+*.pem
+auth.json
+# El perfil personal NO vive en este repositorio: va en su propio repositorio (gentle-herdr-walterion-perfil)
+perfil/
+gentle-herdr-walterion-perfil/
+perfil-*/
+perfil*.zip
+mi-perfil*
+# Marca interna del exportador
+.gentle-herdr-export

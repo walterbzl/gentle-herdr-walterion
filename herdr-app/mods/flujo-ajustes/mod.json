@@ -1,0 +1,20 @@
+{
+  "place": "none",
+  "title": "Ajustes de tamaño (app / terminal / interfaz)",
+  "overlay": {
+    "kind": "window",
+    "width": 560,
+    "height": 0.72
+  },
+  "palette": [
+    {
+      "title": "Ajustes de tamaño (app / terminal / interfaz)",
+      "command": "mod.open",
+      "args": {
+        "name": "flujo-ajustes"
+      },
+      "group": "Flujo",
+      "words": "ajustes tamaño zoom fuente font size terminal interfaz letra texto escala interlineado ajustar"
+    }
+  ]
+}

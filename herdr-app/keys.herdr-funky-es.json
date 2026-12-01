@@ -1,0 +1,29 @@
+{
+  "layout:herdr-funky-es": {
+    "cmd-k": "mod.open:es-palette",
+    "cmd-j": "es-status.toggle",
+    "cmd-.": "es-status.stop",
+    "cmd-alt-1": "es-inspector.tab-changes",
+    "cmd-alt-2": "es-inspector.tab-workers",
+    "cmd-alt-3": "es-inspector.tab-todos",
+    "cmd-alt-4": "es-inspector.tab-auditorias",
+    "cmd-alt-5": "es-inspector.tab-servidores",
+    "cmd-alt-6": "es-inspector.tab-proyecto",
+    "cmd-alt-7": "es-inspector.tab-notas",
+    "cmd-alt-8": "es-inspector.tab-core",
+    "ctrl-shift-1": "es-inspector.tab-changes",
+    "ctrl-shift-2": "es-inspector.tab-workers",
+    "ctrl-shift-3": "es-inspector.tab-todos",
+    "ctrl-shift-4": "es-inspector.tab-auditorias",
+    "ctrl-shift-5": "es-inspector.tab-servidores",
+    "ctrl-shift-6": "es-inspector.tab-proyecto",
+    "ctrl-shift-7": "es-inspector.tab-notas",
+    "ctrl-shift-8": "es-inspector.tab-core",
+    "ctrl-shift-g": "es-tabs.logs",
+    "ctrl-shift-s": "mod.open:flujo-skills",
+    "ctrl-shift-r": "es-tabs.api",
+    "ctrl-shift-q": "es-tabs.sql",
+    "ctrl-shift-m": "flujo-notas.toggle",
+    "ctrl-shift-j": "mod.open:flujo-ajustes"
+  }
+}

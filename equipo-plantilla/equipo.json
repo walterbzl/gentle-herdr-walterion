@@ -1,0 +1,5 @@
+{
+  "nombre": "Mi equipo",
+  "version": "0.1.0",
+  "descripcion": "Plantilla vacía de un paquete de equipo de gentle-herdr: cambia el nombre y rellena reglas/, skills/ y perfil-gentle.json."
+}

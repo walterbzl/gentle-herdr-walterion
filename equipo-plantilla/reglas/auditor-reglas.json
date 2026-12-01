@@ -1,0 +1,9 @@
+{
+  "nombre": "Reglas de mi equipo (ejemplo)",
+  "version": "1",
+  "reglas": [
+    { "id": "readme", "titulo": "README en la raíz", "tipo": "existe", "ruta": "README.md", "gravedad": "warn", "accion": "crea un README.md en la raíz: qué hace el proyecto y cómo arrancarlo" },
+    { "id": "gitignore", "titulo": ".gitignore en la raíz", "tipo": "existe", "ruta": ".gitignore", "gravedad": "warn", "accion": "crea un .gitignore para no versionar dependencias ni secretos" },
+    { "id": "agents", "titulo": "AGENTS.md con las reglas para agentes", "tipo": "existe", "ruta": "AGENTS.md", "gravedad": "warn", "accion": "crea un AGENTS.md con las convenciones del equipo para los agentes" }
+  ]
+}

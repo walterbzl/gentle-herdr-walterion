@@ -1,0 +1,2300 @@
+{
+ "name": "vite",
+ "dist-tags": {
+  "alpha": "6.0.0-alpha.24",
+  "previous": "6.4.6",
+  "latest": "8.4.0",
+  "beta": "8.4.0-beta.2"
+ },
+ "versions": {
+  "6.0.0-alpha.24": {
+   "name": "vite",
+   "version": "6.0.0-alpha.24",
+   "dependencies": {
+    "rollup": "^4.20.0",
+    "esbuild": "^0.21.3",
+    "postcss": "^8.4.43"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.18.0",
+    "cac": "^6.7.14",
+    "ufo": "^1.5.4",
+    "cors": "^2.8.5",
+    "etag": "^1.8.1",
+    "mlly": "^1.7.1",
+    "open": "^8.4.2",
+    "sass": "^1.77.8",
+    "sirv": "^2.0.4",
+    "debug": "^4.3.6",
+    "pathe": "^1.1.2",
+    "tslib": "^2.7.0",
+    "types": "link:./types",
+    "dotenv": "^16.4.5",
+    "mrmime": "^2.0.0",
+    "nanoid": "^5.0.7",
+    "parse5": "^7.1.2",
+    "connect": "^3.7.0",
+    "chokidar": "^3.6.0",
+    "tsconfck": "^3.1.3",
+    "dep-types": "link:./src/types",
+    "fast-glob": "^3.3.2",
+    "picomatch": "^2.3.1",
+    "artichokie": "^0.2.1",
+    "http-proxy": "^1.18.1",
+    "micromatch": "^4.0.8",
+    "periscopic": "^4.0.2",
+    "picocolors": "^1.0.1",
+    "strip-ansi": "^7.1.0",
+    "cross-spawn": "^7.0.3",
+    "escape-html": "^1.0.3",
+    "lightningcss": "^1.26.0",
+    "magic-string": "^0.30.11",
+    "@babel/parser": "^7.25.6",
+    "@types/pnpapi": "^0.0.5",
+    "dotenv-expand": "^11.0.6",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.77.8",
+    "strip-literal": "^2.1.0",
+    "postcss-import": "^16.1.0",
+    "es-module-lexer": "^1.5.4",
+    "postcss-modules": "^6.0.0",
+    "resolve.exports": "^2.0.2",
+    "rollup-plugin-dts": "^6.1.1",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "source-map-support": "^0.5.21",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/pluginutils": "^5.1.0",
+    "postcss-load-config": "^4.0.2",
+    "@rollup/plugin-alias": "^5.1.0",
+    "@ampproject/remapping": "^2.3.0",
+    "rollup-plugin-esbuild": "^6.1.1",
+    "rollup-plugin-license": "^3.5.2",
+    "@rollup/plugin-commonjs": "^26.0.1",
+    "launch-editor-middleware": "^2.8.1",
+    "@jridgewell/trace-mapping": "^0.3.25",
+    "@rollup/plugin-node-resolve": "15.2.3",
+    "@rollup/plugin-dynamic-import-vars": "^2.1.2"
+   },
+   "peerDependencies": {
+    "less": "*",
+    "sass": "*",
+    "stylus": "*",
+    "terser": "^5.4.0",
+    "sugarss": "*",
+    "@types/node": "^18.0.0 || >=20.0.0",
+    "lightningcss": "^1.21.0",
+    "sass-embedded": "*"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "0f7f292a80a33c19425bb6976d34af74ac76121e",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-6.0.0-alpha.24.tgz",
+    "fileCount": 30,
+    "integrity": "sha512-crZHSvNZ9yFieM9BWLvUGYSkxtAnRiJfcKV6vK1Lk1+DPaxetRnmhm+6+bZ29GAWKt66Cy5Xt9NkfpOBq0gXGQ==",
+    "signatures": [
+     {
+      "sig": "MEQCIAwsoNPdDO98/x+Z2Opbvl2VTKAPf32nk3ODnci6yr0NAiBBvhdUyczd8MXjK5SJ/4dQmu182ItlxZXxdeg0YtUADQ==",
+      "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@6.0.0-alpha.24",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 3335880
+   },
+   "engines": {
+    "node": "^18.0.0 || >=20.0.0"
+   },
+   "peerDependenciesMeta": {
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "lightningcss": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "6.4.4": {
+   "name": "vite",
+   "version": "6.4.4",
+   "dependencies": {
+    "fdir": "^6.4.4",
+    "rollup": "^4.34.9",
+    "esbuild": "^0.25.0",
+    "postcss": "^8.5.3",
+    "picomatch": "^4.0.2",
+    "tinyglobby": "^0.2.13"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.18.1",
+    "cac": "^6.7.14",
+    "ufo": "^1.6.1",
+    "cors": "^2.8.5",
+    "etag": "^1.8.1",
+    "mlly": "^1.7.4",
+    "open": "^10.1.1",
+    "sass": "^1.86.3",
+    "sirv": "^3.0.2",
+    "debug": "^4.4.0",
+    "pathe": "^2.0.3",
+    "tslib": "^2.8.1",
+    "types": "link:./types",
+    "dotenv": "^16.5.0",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.5",
+    "parse5": "^7.2.1",
+    "terser": "^5.39.0",
+    "connect": "^3.7.0",
+    "chokidar": "^3.6.0",
+    "tsconfck": "^3.1.5",
+    "dep-types": "link:./src/types",
+    "artichokie": "^0.3.1",
+    "http-proxy": "^1.18.1",
+    "periscopic": "^4.0.2",
+    "picocolors": "^1.1.1",
+    "cross-spawn": "^7.0.6",
+    "escape-html": "^1.0.3",
+    "lightningcss": "^1.29.3",
+    "magic-string": "^0.30.17",
+    "@babel/parser": "^7.27.0",
+    "@types/pnpapi": "^0.0.5",
+    "dotenv-expand": "^12.0.2",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.86.3",
+    "strip-literal": "^3.0.0",
+    "postcss-import": "^16.1.0",
+    "es-module-lexer": "^1.6.0",
+    "postcss-modules": "^6.0.1",
+    "resolve.exports": "^2.0.3",
+    "rollup-plugin-dts": "^6.2.1",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "source-map-support": "^0.5.21",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/pluginutils": "^5.1.4",
+    "postcss-load-config": "^6.0.1",
+    "@rollup/plugin-alias": "^5.1.1",
+    "@ampproject/remapping": "^2.3.0",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "rollup-plugin-license": "^3.6.0",
+    "@rollup/plugin-commonjs": "^28.0.3",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.25",
+    "@rollup/plugin-node-resolve": "16.0.1",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "*",
+    "sass": "*",
+    "yaml": "^2.4.2",
+    "stylus": "*",
+    "terser": "^5.16.0",
+    "sugarss": "*",
+    "@types/node": "^18.0.0 || ^20.0.0 || >=22.0.0",
+    "lightningcss": "^1.21.0",
+    "sass-embedded": "*"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "ddcfd2e568dd4904a9154d8763f2d78a3e9bf443",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-6.4.4.tgz",
+    "fileCount": 35,
+    "integrity": "sha512-xGjU/SyjeNyb0E4KxXBvYz/1C+3JXuujvf2hXNOtnlcE+58o5ajd9N2/n2VhkiJvpCP2qQasnUpx5PXNeI+p1Q==",
+    "signatures": [
+     {
+      "sig": "MEUCIF5hzfileaNmKpE+v+je8Ukk00XJygzrqSjDgkX1BdQXAiEA77xa+LCYee/7uqYWuUVnUbSvPu0+MJBXsV+dznZtDII=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEQCIGbSnGhvPYmjAx+8IT/xJl0joD97nmPlyluI9s2vICD8AiBy19QoLMAvsXojcFN7kOaBrBtszvYhIRJpFc4w5s6grg==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@6.4.4",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2663435
+   },
+   "engines": {
+    "node": "^18.0.0 || ^20.0.0 || >=22.0.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "lightningcss": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.3.4": {
+   "name": "vite",
+   "version": "8.3.4",
+   "dependencies": {
+    "postcss": "^8.5.29",
+    "rolldown": "~1.2.12",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.22.0",
+    "cac": "^7.0.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.105.1",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.0.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.2",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.3",
+    "@babel/parser": "^7.29.9",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.11",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.105.1",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^2.3.2",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.3",
+    "@vitejs/devtools": "^0.7.6",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.4.0",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.28.6",
+    "@rollup/plugin-alias": "^6.0.0",
+    "@vercel/detect-agent": "^1.2.5",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.11.27",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "ba08678ba41ba53f41c251b1772946c27b1c874e",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.3.4.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-IftLE8phJhdNRIGNEV4JCCvfNScoZQVfcXaN8TQropWGJtOHcu+iAB9pHcuGvmEb/kddw0LBe/jS8ztdC6xdiQ==",
+    "signatures": [
+     {
+      "sig": "MEUCIQCeAXB/HwdxpjsWJtL4xB1XW4EQghm8FuRmtk5k3Ok9+AIgIFJBcqIWVFWx5JeaTOpO/Noixu1/SIVjcexDfJ4S5PU=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIQDtkEePcVc6vZxhoADsFqkp0VBbSgevSPxwgXXoG/UidQIgLb5bHn+iddppIY99rGaeeiM+n0AMTnlfU1QwNL/lwig=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.3.4",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2376813
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "6.4.5": {
+   "name": "vite",
+   "version": "6.4.5",
+   "dependencies": {
+    "fdir": "^6.4.4",
+    "rollup": "^4.34.9",
+    "esbuild": "^0.25.0",
+    "postcss": "^8.5.3",
+    "picomatch": "^4.0.2",
+    "tinyglobby": "^0.2.13"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.18.1",
+    "cac": "^6.7.14",
+    "ufo": "^1.6.1",
+    "cors": "^2.8.5",
+    "etag": "^1.8.1",
+    "mlly": "^1.7.4",
+    "open": "^10.1.1",
+    "sass": "^1.86.3",
+    "sirv": "^3.0.2",
+    "debug": "^4.4.0",
+    "pathe": "^2.0.3",
+    "tslib": "^2.8.1",
+    "types": "link:./types",
+    "dotenv": "^16.5.0",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.5",
+    "parse5": "^7.2.1",
+    "terser": "^5.39.0",
+    "connect": "^3.7.0",
+    "chokidar": "^3.6.0",
+    "tsconfck": "^3.1.5",
+    "dep-types": "link:./src/types",
+    "artichokie": "^0.3.1",
+    "http-proxy": "^1.18.1",
+    "periscopic": "^4.0.2",
+    "picocolors": "^1.1.1",
+    "cross-spawn": "^7.0.6",
+    "escape-html": "^1.0.3",
+    "lightningcss": "^1.29.3",
+    "magic-string": "^0.30.17",
+    "@babel/parser": "^7.27.0",
+    "@types/pnpapi": "^0.0.5",
+    "dotenv-expand": "^12.0.2",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.86.3",
+    "strip-literal": "^3.0.0",
+    "postcss-import": "^16.1.0",
+    "es-module-lexer": "^1.6.0",
+    "postcss-modules": "^6.0.1",
+    "resolve.exports": "^2.0.3",
+    "rollup-plugin-dts": "^6.2.1",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "source-map-support": "^0.5.21",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/pluginutils": "^5.1.4",
+    "postcss-load-config": "^6.0.1",
+    "@rollup/plugin-alias": "^5.1.1",
+    "@ampproject/remapping": "^2.3.0",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "rollup-plugin-license": "^3.6.0",
+    "@rollup/plugin-commonjs": "^28.0.3",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.25",
+    "@rollup/plugin-node-resolve": "16.0.1",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "*",
+    "sass": "*",
+    "yaml": "^2.4.2",
+    "stylus": "*",
+    "terser": "^5.16.0",
+    "sugarss": "*",
+    "@types/node": "^18.0.0 || ^20.0.0 || >=22.0.0",
+    "lightningcss": "^1.21.0",
+    "sass-embedded": "*"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "8da9987120422f92e432b6d25535b82cee867dad",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-6.4.5.tgz",
+    "fileCount": 35,
+    "integrity": "sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==",
+    "signatures": [
+     {
+      "sig": "MEUCIQDMK3/pOrZI6kxjXzkBB4L2u+acNHbs1SkeEBYBIZv8TwIgb4MPvKc5VDQyC/sP4WesilUZPdyh3+zb1bLM14yNhYI=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIQCtXrQlI2N8iU+OV/kyWh/lb9VuH8FRSeQ869DsbRwA6wIgeftvTKpck+VF8qSYGOSPN1cgVuXYI2cXSh2E63j4YXk=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@6.4.5",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2663493
+   },
+   "engines": {
+    "node": "^18.0.0 || ^20.0.0 || >=22.0.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "lightningcss": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.3.5": {
+   "name": "vite",
+   "version": "8.3.5",
+   "dependencies": {
+    "postcss": "^8.5.30",
+    "rolldown": "~1.2.14",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.22.0",
+    "cac": "^7.1.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.105.2",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.0.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.2",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.3",
+    "@babel/parser": "^7.29.9",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.105.2",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^2.3.2",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.0",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.4.0",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.28.8",
+    "@rollup/plugin-alias": "^6.0.0",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.11.29",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "9614f66026cb92fe486cb9d3c90780b2a69fc85d",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.3.5.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-z1YpjieJ9g0ebTmQpLBv/oq9E3F9EIlOe+7LahW8SrE3LTiG3udBRUXQOlYXP9b+IC2q2phHeVxj9xGlw34OEQ==",
+    "signatures": [
+     {
+      "sig": "MEUCIQCkxHmW9S61MNuyy4DXnW7ycbvIM+zLgMLTZY8apoH/7QIgUYeeXGnwTa1EtnZYtLxO8KeaaprYp0Zleoi3Z0ptC4o=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEQCIBXwoS/AmN2uPnY/afXHZ95+19ukFqZNAU1UXqF3/wZEAiAPd1Qjn/zSliT6hF8t80jMjz9Gjqw324wpmsbW+fGQXQ==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.3.5",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2383283
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.3.6": {
+   "name": "vite",
+   "version": "8.3.6",
+   "dependencies": {
+    "postcss": "^8.5.32",
+    "rolldown": "~1.2.16",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.22.1",
+    "cac": "^7.1.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.107.1",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.0.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.2",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.12",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.107.1",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^2.3.2",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.0",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.5.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.29.0",
+    "@rollup/plugin-alias": "^6.0.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.11.34",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "ff2eb6b0b18e910c08a79c59a80faebecd422808",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.3.6.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-UI7dK29NnS54Fk+mmo7o+jI6U8Fp7hDl+X5Q1k45WH+d4dSlbLVUETGQ+hfkNgvLQGyoElPj837nZyv4MBc0VA==",
+    "signatures": [
+     {
+      "sig": "MEUCIQCDHJcb+kpbo0I4skWjOg+hKKBYi5KPjwHNVVruTXucfQIgUwuT9V03qrAsQ4XY5FzEcFyGf9oyLTh6esnb0B/Mh28=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEYCIQDYD0lQ0EWrCLuFWywfGZDnd4SVkmDsbnIveZvv+pc6YgIhAMqbdSnLkrQqMryIaXV2VxccTHj47EF8PjSxUpjnPmfV",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.3.6",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2377714
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.3.7": {
+   "name": "vite",
+   "version": "8.3.7",
+   "dependencies": {
+    "postcss": "^8.5.32",
+    "rolldown": "~1.2.18",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.22.1",
+    "cac": "^7.1.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.107.1",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.0.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.2",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.12",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.107.1",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^2.3.2",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.0",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.5.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.29.0",
+    "@rollup/plugin-alias": "^6.0.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.11.34",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "0fb4dc6a6d15129bf9b4cab99b1c331becf68029",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.3.7.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-oxh0dMxrayBr33ScJvvBJ2HBQ2jc1TBrXKR2NyL/MJ9WPuX19mN2DXWUmywKdyw5RFVQBo8hmtb2FMC0LHrnng==",
+    "signatures": [
+     {
+      "sig": "MEYCIQDxzy9CDpJbkFeoMJd+ybGsL7S1Vfdxg/6QnEWIhNwFxgIhAPUpk0s9/b3m2pfYtDd7JfA5s4p/idzrBgdX08tSWvZz",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIGJnFBFcLRDA1hL/6vSnHbyWZlWqgcTxgP81EWOmhHApAiEAu4mCouGVeYoIMk9pb/SzvCcTXVhWBd1OxA3owPfDYwo=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.3.7",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2377792
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.2.6": {
+   "name": "vite",
+   "version": "8.2.6",
+   "dependencies": {
+    "postcss": "^8.5.26",
+    "rolldown": "~1.2.18",
+    "picomatch": "^4.0.5",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.21.3",
+    "cac": "^7.0.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.102.0",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.0.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.50.0",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "chokidar": "^3.6.0",
+    "artichokie": "^0.4.4",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "cross-spawn": "^7.0.6",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.2.0",
+    "@babel/parser": "^7.29.8",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "4.1.10",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.102.0",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^2.3.1",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.3",
+    "@vitejs/devtools": "^0.4.12",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.4.0",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.29.0",
+    "@rollup/plugin-alias": "^6.0.0",
+    "@vercel/detect-agent": "^1.2.5",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.11.14",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.4.0 || ^0.5.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "87354005c219491420d951d4402533a5a68f3d00",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.2.6.tgz",
+    "fileCount": 36,
+    "integrity": "sha512-+4YoQBpUCk8NeFrUV/sgmJA/5RFoj+IFkDazfvidLg/wrP8h1ujnCfg9+IS8TLPaP4O5BDPJehyi9mDSrrzezQ==",
+    "signatures": [
+     {
+      "sig": "MEYCIQDcvR41kmOsZQv+gqRoVH2grfYg/tWRFF8GsUyzA+FHlgIhANFituOjdHPgzBaPdLq2mzAKsZLR8RwtcP1tCEn+5x4l",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCID39FkA6b22BkceHq5Qznl8O3IcCJRfccW7PFjjPhnpkAiEAveqMLo+WHe4y/o/rgtfr1bH88odDl57dNoQ7w4MWjQk=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.2.6",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2334028
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "7.3.8": {
+   "name": "vite",
+   "version": "7.3.8",
+   "dependencies": {
+    "fdir": "^6.5.0",
+    "rollup": "^4.43.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "postcss": "^8.5.6",
+    "picomatch": "^4.0.3",
+    "tinyglobby": "^0.2.15"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.18.3",
+    "cac": "^6.7.14",
+    "ufo": "^1.6.1",
+    "cors": "^2.8.5",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.0",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.94.2",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "dotenv": "^17.2.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.6",
+    "parse5": "^8.0.0",
+    "terser": "^5.44.1",
+    "connect": "^3.7.0",
+    "premove": "^4.0.0",
+    "chokidar": "^3.6.0",
+    "rolldown": "^1.0.0-beta.52",
+    "tsconfck": "^3.1.6",
+    "artichokie": "^0.4.2",
+    "periscopic": "^4.0.2",
+    "picocolors": "^1.1.1",
+    "cross-spawn": "^7.0.6",
+    "escape-html": "^1.0.3",
+    "http-proxy-3": "^1.22.0",
+    "lightningcss": "^1.30.2",
+    "magic-string": "^0.30.21",
+    "@babel/parser": "^7.28.5",
+    "@types/pnpapi": "^0.0.5",
+    "dotenv-expand": "^12.0.3",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.93.3",
+    "strip-literal": "^3.1.0",
+    "postcss-import": "^16.1.1",
+    "es-module-lexer": "^1.7.0",
+    "postcss-modules": "^6.0.1",
+    "resolve.exports": "^2.0.3",
+    "@oxc-project/types": "0.95.0",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.3.0",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.18.1",
+    "@rollup/plugin-alias": "^5.1.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "@rolldown/pluginutils": "^1.0.0-beta.52",
+    "rollup-plugin-license": "^3.6.0",
+    "@rollup/plugin-commonjs": "^29.0.0",
+    "baseline-browser-mapping": "^2.8.32",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.2",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "lightningcss": "^1.21.0",
+    "sass-embedded": "^1.70.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "3ca056297e2bf004fe5a7e40b03c18a7aa133ada",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz",
+    "fileCount": 39,
+    "integrity": "sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==",
+    "signatures": [
+     {
+      "sig": "MEQCIBabtFQoGLIWv0lRmaXkGG3laiM7tQpJqYooje/x0St8AiBF0pT98dDcZTzbqL+kgkiQA/KST9nG8+fJj/0Oo0S+rw==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEQCIHWYHKrMv7DS88bs00k54hvQCSLG/cErgndG1T8BgpxgAiB6kwafEht15IlAvgKawahkPvu1QliSpMCAdIzhh9aNjA==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@7.3.8",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2244502
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "lightningcss": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.1.7": {
+   "name": "vite",
+   "version": "8.1.7",
+   "dependencies": {
+    "postcss": "^8.5.17",
+    "rolldown": "~1.1.7",
+    "picomatch": "^4.0.5",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.32.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.21.0",
+    "cac": "^7.0.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.101.0",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.0.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.49.0",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.1",
+    "premove": "^4.0.0",
+    "chokidar": "^3.6.0",
+    "artichokie": "^0.4.4",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "cross-spawn": "^7.0.6",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^0.30.21",
+    "@babel/parser": "^7.29.7",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "4.1.10",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.100.0",
+    "strip-literal": "^3.1.0",
+    "postcss-import": "^16.1.1",
+    "es-module-lexer": "^2.3.1",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.3",
+    "@vitejs/devtools": "^0.3.4",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.4.0",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.27.6",
+    "@rollup/plugin-alias": "^6.0.0",
+    "@vercel/detect-agent": "^1.2.3",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.10.43",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.3.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "e87123b0e0185cb3f7e142dfb5baa8ee8020c35e",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.1.7.tgz",
+    "fileCount": 35,
+    "integrity": "sha512-VUfShUOzJPHXz1o6YpAy92kkbuke3SWfEnHzFKg6oIc+tfXHgSiIz36RhKR4UP0FvJaY8Ku/NPFjMRodAccWWg==",
+    "signatures": [
+     {
+      "sig": "MEUCIFoVOqo+CRkTGvNxIzuknQRLbh3p6EnGPgfqJwdJVSq8AiEAofFjU2SxEimRLP/PyVzh4OwmTJyGycP7I5nPtAK+q3Q=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEYCIQCtclf6qi1VJsuu3/p3/aF7nL7m3DSPqTPGxgDVzIIhJwIhALD72cQat7v3O7+0F0tqf7imDqfekoIUyjpRAU3BbjuF",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.1.7",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2253315
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "6.4.6": {
+   "name": "vite",
+   "version": "6.4.6",
+   "dependencies": {
+    "fdir": "^6.4.4",
+    "rollup": "^4.34.9",
+    "esbuild": "^0.25.0",
+    "postcss": "^8.5.3",
+    "picomatch": "^4.0.2",
+    "tinyglobby": "^0.2.13"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.18.1",
+    "cac": "^6.7.14",
+    "ufo": "^1.6.1",
+    "cors": "^2.8.5",
+    "etag": "^1.8.1",
+    "mlly": "^1.7.4",
+    "open": "^10.1.1",
+    "sass": "^1.86.3",
+    "sirv": "^3.0.2",
+    "debug": "^4.4.0",
+    "pathe": "^2.0.3",
+    "tslib": "^2.8.1",
+    "types": "link:./types",
+    "dotenv": "^16.5.0",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.5",
+    "parse5": "^7.2.1",
+    "terser": "^5.39.0",
+    "connect": "^3.7.0",
+    "chokidar": "^3.6.0",
+    "tsconfck": "^3.1.5",
+    "dep-types": "link:./src/types",
+    "artichokie": "^0.3.1",
+    "http-proxy": "^1.18.1",
+    "periscopic": "^4.0.2",
+    "picocolors": "^1.1.1",
+    "cross-spawn": "^7.0.6",
+    "escape-html": "^1.0.3",
+    "lightningcss": "^1.29.3",
+    "magic-string": "^0.30.17",
+    "@babel/parser": "^7.27.0",
+    "@types/pnpapi": "^0.0.5",
+    "dotenv-expand": "^12.0.2",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.86.3",
+    "strip-literal": "^3.0.0",
+    "postcss-import": "^16.1.0",
+    "es-module-lexer": "^1.6.0",
+    "postcss-modules": "^6.0.1",
+    "resolve.exports": "^2.0.3",
+    "rollup-plugin-dts": "^6.2.1",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "source-map-support": "^0.5.21",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/pluginutils": "^5.1.4",
+    "postcss-load-config": "^6.0.1",
+    "@rollup/plugin-alias": "^5.1.1",
+    "@ampproject/remapping": "^2.3.0",
+    "rollup-plugin-esbuild": "^6.2.1",
+    "rollup-plugin-license": "^3.6.0",
+    "@rollup/plugin-commonjs": "^28.0.3",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.25",
+    "@rollup/plugin-node-resolve": "16.0.1",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "*",
+    "sass": "*",
+    "yaml": "^2.4.2",
+    "stylus": "*",
+    "terser": "^5.16.0",
+    "sugarss": "*",
+    "@types/node": "^18.0.0 || ^20.0.0 || >=22.0.0",
+    "lightningcss": "^1.21.0",
+    "sass-embedded": "*"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "52fc46a50b53ed4775ac4b2c685d3cd0dfe38f8f",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-6.4.6.tgz",
+    "fileCount": 35,
+    "integrity": "sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==",
+    "signatures": [
+     {
+      "sig": "MEYCIQDCaNvlpAbHTUpYiFSfKlq9D7IYMWH+ZWJsNcib69aJnQIhAMOefNsMRekveKUs1bLRuP4XnpQI9hfU/frT2Ko7axjB",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIQCL7ZLB9fnJzUqagna1SCFJYG5SoTPdMGT6TCoXUe+SGgIgHu0MJvh0gX+ncZUeDW29px60qf1DaM2jIt8Y6KdXy2I=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@6.4.6",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2663958
+   },
+   "engines": {
+    "node": "^18.0.0 || ^20.0.0 || >=22.0.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "lightningcss": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.3.8": {
+   "name": "vite",
+   "version": "8.3.8",
+   "dependencies": {
+    "postcss": "^8.5.32",
+    "rolldown": "~1.2.18",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3"
+   },
+   "devDependencies": {
+    "ws": "^8.22.2",
+    "cac": "^7.1.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.108.1",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.1.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.2",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.13",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.108.1",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^2.3.2",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.2",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.5.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.29.0",
+    "@rollup/plugin-alias": "^6.0.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.1",
+    "baseline-browser-mapping": "^2.11.35",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "ad713bf2e46c241f344b5e50401297b77a08621d",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.3.8.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-LzOn3h9rG/0vhLdXrV4yJ4QFA9eEoqCl+Yx+kGJd7aB9w6nfNgVHKSYwLPZUHrz4ZGa+t+kXjV9itvcHDLQouA==",
+    "signatures": [
+     {
+      "sig": "MEUCIAb30s2ngsUhJH8f88SekTPwXwpHFaKciSR2/BqZ8I+kAiEA4CmowZn0Dn4zGxVQZtBLlQrprvINx5XZvp+KCaALqnU=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEYCIQCY4ih3Q/Akd3iyT0BlfojGL694FtI44uFZr3IECNUtSgIhAKGpRaO34C4yFh9+gunvi2UmhKQvK+vHUzvqhnIltka0",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.3.8",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2405422
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.4.0-beta.1": {
+   "name": "vite",
+   "version": "8.4.0-beta.1",
+   "dependencies": {
+    "postcss": "^8.5.33",
+    "rolldown": "~1.3.2",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3",
+    "napi-windows-process-start-time": "^0.1.0"
+   },
+   "devDependencies": {
+    "ws": "^8.23.0",
+    "cac": "^7.1.0",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.108.2",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.1.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.2",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.14",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.108.2",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^3.0.4",
+    "postcss-modules": "^9.0.1",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.2",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.5.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.30.2",
+    "@rollup/plugin-alias": "^6.0.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.2",
+    "baseline-browser-mapping": "^2.11.37",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "5d1eb44a32fcc26c3a270b19921146124575fd64",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.4.0-beta.1.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-9OWTBiyU2jEn7PdmgVnoZ8ewHqNlS3eUJQJNhEV0xUJDVlzJ6K2ptjPSztJCNkPp0EdaEnfkGoSUjMG20CnLSQ==",
+    "signatures": [
+     {
+      "sig": "MEQCICOesi61B3w6gUPj6Gc0OQnhZUxh5FUnYhg3lU/Oo+vOAiAh9XRVpBAOG8DhtVBQdCNNJHgFQupSPVn4GhYgiwdu7w==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIBIJvU+FA/8J9WiTA4LYpdsf5eteuGV2//XuDeCoWwoHAiEA+XvHQRGuBWNirjqahK7WsD8jUYAKRQmAZOQmz7V5MwE=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.4.0-beta.1",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2479930
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.4.0-beta.2": {
+   "name": "vite",
+   "version": "8.4.0-beta.2",
+   "dependencies": {
+    "postcss": "^8.5.33",
+    "rolldown": "~1.3.2",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3",
+    "napi-windows-process-start-time": "^0.1.0"
+   },
+   "devDependencies": {
+    "ws": "^8.23.0",
+    "cac": "^7.1.1",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.108.2",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.1.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.4",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.15",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.108.2",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^3.0.5",
+    "postcss-modules": "^9.1.3",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.3",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.5.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.30.2",
+    "@rollup/plugin-alias": "^6.0.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.2",
+    "baseline-browser-mapping": "^2.11.39",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@jridgewell/sourcemap-codec": "^1.6.0",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "ef8ac18665360daf391efb14b82dcf893f285137",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.4.0-beta.2.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-8fskY8kvxs4qpW9AZchwEwzh6qI2e9YY9etlHfFzENM1kZeZRcnx2l1HX24uTrZ5mj7TqV+WEBvX8SyxHgSwpw==",
+    "signatures": [
+     {
+      "sig": "MEUCICO0cMJLHc3GZz4ONo613FxoYQBJlp2ipcIH7gdIb915AiEA9KQwi6cw2kSRb37gn39lBxQviXL3Jq/kzfKKKSxMLc0=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIBHrk3qQ5tIUzfJ3g0AAse+IoCCJau13FXz5lfNUCh9YAiEAixkaIyl2UOLFBafxNQvS7/SwsGgmdNVJPnhJKjEEj7o=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.4.0-beta.2",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2497529
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  },
+  "8.4.0": {
+   "name": "vite",
+   "version": "8.4.0",
+   "dependencies": {
+    "postcss": "^8.5.33",
+    "rolldown": "~1.3.2",
+    "picomatch": "^4.0.7",
+    "tinyglobby": "^0.2.17",
+    "lightningcss": "^1.33.0"
+   },
+   "optionalDependencies": {
+    "fsevents": "~2.3.3",
+    "napi-windows-process-start-time": "^0.1.0"
+   },
+   "devDependencies": {
+    "ws": "^8.23.0",
+    "cac": "^7.1.1",
+    "ufo": "^1.6.4",
+    "cors": "^2.8.6",
+    "etag": "^1.8.1",
+    "mlly": "^1.8.2",
+    "obug": "^1.0.2",
+    "open": "^10.2.0",
+    "sass": "^1.108.2",
+    "sirv": "^3.0.2",
+    "pathe": "^2.0.3",
+    "mrmime": "^2.0.1",
+    "nanoid": "^5.1.16",
+    "parse5": "^8.1.1",
+    "rollup": "^4.59.0",
+    "terser": "^5.51.4",
+    "connect": "^3.7.0",
+    "esbuild": "^0.28.2",
+    "premove": "^4.0.0",
+    "std-env": "^4.3.0",
+    "chokidar": "^3.6.0",
+    "tinyexec": "^1.3.1",
+    "artichokie": "^0.4.5",
+    "periscopic": "^4.0.3",
+    "picocolors": "^1.1.1",
+    "escape-html": "^1.0.3",
+    "fresh-import": "^0.2.1",
+    "http-proxy-3": "^1.23.3",
+    "magic-string": "^1.4.5",
+    "@babel/parser": "^7.29.15",
+    "@types/pnpapi": "^0.0.5",
+    "@vitest/utils": "^4.1.12",
+    "dotenv-expand": "^13.0.0",
+    "estree-walker": "^3.0.3",
+    "sass-embedded": "^1.108.2",
+    "strip-literal": "^4.0.0",
+    "postcss-import": "^16.2.0",
+    "es-module-lexer": "^3.0.5",
+    "postcss-modules": "^9.1.3",
+    "resolve.exports": "^2.0.4",
+    "@vitejs/devtools": "^0.8.3",
+    "@polka/compression": "^1.0.0-next.25",
+    "@types/escape-html": "^1.0.4",
+    "convert-source-map": "^2.0.0",
+    "@rollup/pluginutils": "^5.5.1",
+    "postcss-load-config": "^6.0.1",
+    "rolldown-plugin-dts": "^0.30.2",
+    "@rollup/plugin-alias": "^6.0.1",
+    "@jridgewell/remapping": "^2.3.5",
+    "rollup-plugin-license": "^3.7.2",
+    "baseline-browser-mapping": "^2.11.39",
+    "launch-editor-middleware": "^2.14.2",
+    "@jridgewell/trace-mapping": "^0.3.31",
+    "host-validation-middleware": "^0.1.4",
+    "@jridgewell/sourcemap-codec": "^1.6.0",
+    "@voidzero-dev/vite-task-client": "^0.2.0",
+    "@rollup/plugin-dynamic-import-vars": "2.1.4"
+   },
+   "peerDependencies": {
+    "tsx": "^4.8.1",
+    "jiti": ">=1.21.0",
+    "less": "^4.0.0",
+    "sass": "^1.70.0",
+    "yaml": "^2.4.2",
+    "stylus": ">=0.54.8",
+    "terser": "^5.16.0",
+    "esbuild": "^0.27.0 || ^0.28.0",
+    "sugarss": "^5.0.0",
+    "@types/node": "^20.19.0 || >=22.12.0",
+    "sass-embedded": "^1.70.0",
+    "@vitejs/devtools": "^0.7.1 || ^0.8.0"
+   },
+   "bin": {
+    "vite": "bin/vite.js"
+   },
+   "dist": {
+    "shasum": "ede4d65df5a10ce98cebf1a6526073f2337c7cc7",
+    "tarball": "https://registry.npmjs.org/vite/-/vite-8.4.0.tgz",
+    "fileCount": 37,
+    "integrity": "sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==",
+    "signatures": [
+     {
+      "sig": "MEYCIQCK+UOVpuKFribPhJFtenZA7jhiHeCEJXmCg1iVWOcrMwIhANuLvCJPQu2RxKALIxMwWDs8YiEZ2Ko5rfVnC8tkPimo",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+      "sig": "MEUCIA0z1Fxta14u9XR1weCVWB4x38jeDsvf7kSLdVYQ3cNzAiEAgS1SaZ4lT7EZX1YvqMkkJkVopWlkY8iDzUvCdtLS7wk="
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/vite@8.4.0",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 2497515
+   },
+   "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+   },
+   "peerDependenciesMeta": {
+    "tsx": {
+     "optional": true
+    },
+    "jiti": {
+     "optional": true
+    },
+    "less": {
+     "optional": true
+    },
+    "sass": {
+     "optional": true
+    },
+    "yaml": {
+     "optional": true
+    },
+    "stylus": {
+     "optional": true
+    },
+    "terser": {
+     "optional": true
+    },
+    "esbuild": {
+     "optional": true
+    },
+    "sugarss": {
+     "optional": true
+    },
+    "@types/node": {
+     "optional": true
+    },
+    "sass-embedded": {
+     "optional": true
+    },
+    "@vitejs/devtools": {
+     "optional": true
+    }
+   },
+   "funding": "https://github.com/vitejs/vite?sponsor=1"
+  }
+ },
+ "modified": "2026-11-26T10:59:36.622Z"
+}

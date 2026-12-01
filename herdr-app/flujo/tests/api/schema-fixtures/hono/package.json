@@ -1,0 +1,1 @@
+{ "name": "fx-schema-hono", "type": "module", "scripts": { "dev": "bun --watch src/index.ts" }, "dependencies": { "hono": "^4.0.0", "zod": "^3.0.0", "@hono/zod-validator": "^0.4.0" } }

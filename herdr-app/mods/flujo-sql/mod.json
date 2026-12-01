@@ -1,0 +1,12 @@
+{
+  "place": "none",
+  "title": "SQL: funciones, vistas y procedimientos",
+  "palette": [
+    {
+      "title": "SQL: funciones, vistas y procedimientos",
+      "command": "es-tabs.sql",
+      "group": "Flujo",
+      "words": "sql funciones vistas procedimientos spc trigger postgres consultas definiciones donde se usa como probar"
+    }
+  ]
+}

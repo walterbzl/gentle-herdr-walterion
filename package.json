@@ -1,0 +1,33 @@
+{
+  "name": "gentle-herdr-walterion",
+  "version": "1.2.0",
+  "description": "WalteriON · para Gentle Shell: tema crimson-dark y skill estandar-logs para Gentle Shell (Pi). Proyecto no oficial. Unofficial add-on for Gentle Shell and Herdr.",
+  "license": "MIT",
+  "author": "walterbzl",
+  "homepage": "https://github.com/walterbzl/gentle-herdr-walterion#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/walterbzl/gentle-herdr-walterion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/walterbzl/gentle-herdr-walterion/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "gentle-shell-package",
+    "gentle-shell-theme",
+    "gentle-shell-extension",
+    "gentle-shell",
+    "herdr",
+    "agentes",
+    "windows"
+  ],
+  "pi": {
+    "themes": [
+      "./pi/themes/*.json"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  }
+}

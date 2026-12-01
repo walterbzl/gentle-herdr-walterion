@@ -1,0 +1,1 @@
+{ "place": "none", "title": "Notas", "overlay": { "kind": "window", "key": "flujo-notas", "width": 780, "height": 580 }, "palette": [{ "title": "Notas", "command": "flujo-notas.toggle", "group": "Flujo", "words": "notas notes apuntes memo solapa cajón columna captura rápida snippets proyecto global" }] }

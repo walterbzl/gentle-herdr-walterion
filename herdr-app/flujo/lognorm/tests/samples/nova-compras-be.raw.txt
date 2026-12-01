@@ -1,0 +1,14 @@
+Change detected in 'C:\\work\\acme-compras\\main\\backend\\node_modules\\ip-address\\dist\\v6\\regular-expressions.js'
+Restarting 'src/server.js'
+══════════════════════════════════════════════════════════════════════
+2026-11-28 05:24:43 ✓ SUCCESS Servidor iniciado exitosamente
+2026-11-28 05:24:43 ℹ INFO    Puerto: 3000
+2026-11-28 05:24:43 ℹ INFO    Entorno: development
+2026-11-28 05:24:43 ℹ INFO    CORS origins permitidos: http://localhost:5173, http://192.0.2.10:3003, http://localhost:3003, https://compras.example.com
+2026-11-28 05:24:43 ℹ INFO    JWT: Habilitado
+══════════════════════════════════════════════════════════════════════
+2026-11-28 05:24:43 ℹ INFO    Iniciando monitoreo de base de datos...
+2026-11-28 05:24:43 ℹ INFO    Verificando conexión a base de datos...
+2026-11-28 05:24:48 ⚠ WARN    Base de datos desconectada: Error de conexión: Connection terminated due to connection timeout
+2026-11-28 05:24:48 ✓ SUCCESS Sistema listo para recibir peticiones
+──────────────────────────────────────────────────────────────────────

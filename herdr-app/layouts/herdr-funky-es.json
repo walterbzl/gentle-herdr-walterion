@@ -1,0 +1,199 @@
+{
+  "id": "root",
+  "type": "row",
+  "titlebar": "none",
+  "traffic_lights": [
+    14,
+    17
+  ],
+  "background": "canvas",
+  "theme": {
+    "light": "gentle-shell-light",
+    "dark": "crimson-dark"
+  },
+  "terminal_padding": [
+    14,
+    12
+  ],
+  "divider": {
+    "width": 1,
+    "color": "border"
+  },
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "size": {
+        "px": 300
+      },
+      "min": 44,
+      "max": 480,
+      "background": "chrome",
+      "resizable": false,
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "size": {
+            "px": 44
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "es-sidebar",
+            "props": {
+              "part": "brand"
+            }
+          }
+        },
+        {
+          "id": "spaces",
+          "type": "block",
+          "size": {
+            "px": 200.25
+          },
+          "min": 54,
+          "content": {
+            "mod": "es-spaces"
+          }
+        },
+        {
+          "id": "agents",
+          "type": "block",
+          "size": {
+            "weight": 1
+          },
+          "min": 60,
+          "content": {
+            "mod": "flujo-agent-cards"
+          }
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "size": {
+            "px": 111
+          },
+          "content": {
+            "mod": "es-sidebar",
+            "props": {
+              "part": "usage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "resizable": false,
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "size": {
+            "px": 44
+          },
+          "window_drag": true,
+          "content": {
+            "mod": "es-tabs"
+          }
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "padding": 8,
+          "gap": 8,
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "gap": 8,
+                  "radius": 0,
+                  "background": "background",
+                  "lone": true,
+                  "border": {
+                    "width": 1,
+                    "color": "border"
+                  },
+                  "focus": {
+                    "width": 1,
+                    "color": "accent"
+                  },
+                  "header": {
+                    "content": {
+                      "mod": "es-pane"
+                    },
+                    "height": 40,
+                    "position": "top",
+                    "reveal": "always"
+                  }
+                }
+              },
+              "title": "Terminal"
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "size": {
+                "px": 680
+              },
+              "min": 340,
+              "max": 960,
+              "radius": 0,
+              "background": "chrome",
+              "border": {
+                "width": 1,
+                "color": "border"
+              },
+              "children": [
+                {
+                  "id": "panel-views",
+                  "type": "stack",
+                  "active": "inspector",
+                  "size": {
+                    "weight": 1
+                  },
+                  "children": [
+                    {
+                      "id": "inspector",
+                      "type": "block",
+                      "title": "Inspector",
+                      "content": {
+                        "mod": "es-inspector"
+                      }
+                    },
+                    {
+                      "id": "notas",
+                      "type": "block",
+                      "title": "Notas",
+                      "background": "chrome",
+                      "content": {
+                        "mod": "flujo-notas",
+                        "props": {
+                          "part": "panel"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "type": "block",
+          "size": {
+            "px": 28
+          },
+          "content": {
+            "mod": "es-status"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "_doc": [
+    "Mapa editable de la pestaña «Proyecto» del inspector (S29 / C33): tecnología detectada -> skills que conviene tener. Solo sugiere: nunca instala nada.",
+    "Cada skill sale como ✓ instalada (~/.claude/skills, ~/.agents/skills o las del propio proyecto: .claude/skills y .agents/skills) o «falta».",
+    "map: la clave es el id de la tecnología (vue, vite, prisma, postgres, tailwind, zod, express, hono, nestjs, angular, spring-boot, java, python, django, pytest, electron, go, ...). Con «@<mayor>» (react@19, tailwind@4, zod@4) solo vale cuando el rango del proyecto empieza en esa versión mayor.",
+    "Un valor es una lista de nombres de skill. «a|b» = cualquiera de las dos; «angular-*» = cualquier skill con ese prefijo.",
+    "siempre: skills del estándar que se sugieren en todo proyecto.",
+    "Los cambios se leen al pulsar ↻ en el bloque Skills sugeridas.",
+    "Ampliaciones personales (skills de tu empresa): crea flujo/proyecto/skills-map.local.json con el mismo formato; se suma a este mapa y no se publica."
+  ],
+  "map": {
+    "vue": [
+      "vue",
+      "vue-best-practices"
+    ],
+    "pinia": [
+      "vue-pinia-best-practices"
+    ],
+    "nuxt": [
+      "nuxt"
+    ],
+    "vite": [
+      "vite"
+    ],
+    "vitest": [
+      "vitest"
+    ],
+    "playwright": [
+      "playwright",
+      "playwright-best-practices"
+    ],
+    "tailwind": [
+      "tailwind-css-patterns"
+    ],
+    "tailwind@4": [
+      "tailwind-4"
+    ],
+    "typescript": [
+      "typescript"
+    ],
+    "zod": [
+      "zod"
+    ],
+    "zod@4": [
+      "zod-4"
+    ],
+    "express": [
+      "nodejs-backend-patterns",
+      "nodejs-best-practices"
+    ],
+    "hono": [
+      "nodejs-backend-patterns",
+      "nodejs-best-practices"
+    ],
+    "fastify": [
+      "nodejs-backend-patterns",
+      "nodejs-best-practices"
+    ],
+    "koa": [
+      "nodejs-backend-patterns",
+      "nodejs-best-practices"
+    ],
+    "nestjs": [
+      "nodejs-backend-patterns",
+      "nodejs-best-practices"
+    ],
+    "oxlint": [
+      "oxlint"
+    ],
+    "react": [
+      "vercel-react-best-practices"
+    ],
+    "react@19": [
+      "react-19"
+    ],
+    "zustand": [
+      "zustand-5"
+    ],
+    "nextjs": [
+      "nextjs-15"
+    ],
+    "angular": [
+      "angular-*"
+    ],
+    "pytest": [
+      "pytest"
+    ],
+    "django": [
+      "django-drf"
+    ],
+    "spring-boot": [
+      "spring-boot-3"
+    ],
+    "java": [
+      "java-21"
+    ],
+    "electron": [
+      "electron"
+    ],
+    "go": [
+      "go-testing"
+    ]
+  },
+  "siempre": [
+    "estandar-logs"
+  ]
+}

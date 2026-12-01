@@ -1,0 +1,479 @@
+{
+ "name": "zod",
+ "dist-tags": {
+  "next": "3.25.0-beta.20250519T094321",
+  "alpha": "3.25.68-alpha.11",
+  "beta": "4.1.13-beta.0",
+  "canary": "4.5.0-canary.20260828T171753",
+  "latest": "4.6.7"
+ },
+ "versions": {
+  "3.25.0-beta.20250519T094321": {
+   "name": "zod",
+   "version": "3.25.0-beta.20250519T094321",
+   "dist": {
+    "shasum": "9e3bb9b86902227adc65f69c0d271a8cba186447",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-3.25.0-beta.20250519T094321.tgz",
+    "fileCount": 615,
+    "integrity": "sha512-FvDMTcBUhM/CZjeT0HJQ8M6KbSGRPHqEx2yLWx9kDU3ufoTiq7tQAI8UyBJ/82CBp1mv6tKVWp00ll6zV/WxmA==",
+    "signatures": [
+     {
+      "sig": "MEUCIQC8CcDH/9RoOQztFh9Vo+DP19gJkVxDUkyi9+BUjUoHdwIgHgttE5eu05IY67LGmHDDBKHOg8Uc0B9HlC/nHlOtiyc=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "unpackedSize": 3437165
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "3.25.68-alpha.11": {
+   "name": "zod",
+   "version": "3.25.68-alpha.11",
+   "dist": {
+    "shasum": "98e305f0be2e60309ca6fbbed70a9ba0d72827c6",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-3.25.68-alpha.11.tgz",
+    "fileCount": 351,
+    "integrity": "sha512-n0QfSdGubn5cWjnQTW8c/ihOj3ocByAjyvyDzJdbJrLsaS0J/LfXxI6V9oIX9Zjz45JIzZxB3XLdJrlAY9V5DA==",
+    "signatures": [
+     {
+      "sig": "MEYCIQCp1T4vhPcKlM+vNMfx1aM0JzyQ4FAgIzue/0GpguDs5QIhAPjsub8SD7nXkSxHzPkidzYziQ+mvS0V733qjUEOaln0",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "unpackedSize": 1867116
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.1.13-beta.0": {
+   "name": "zod",
+   "version": "4.1.13-beta.0",
+   "dist": {
+    "shasum": "3b456ebd5bdffa2dba036fd55f8310665ba8b32e",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.1.13-beta.0.tgz",
+    "fileCount": 656,
+    "integrity": "sha512-l3XQFd864Dnxm5VeWREecjSiZVy0XhpFwVePPSMJKSZnubKTu2i55g0/ErIiQSGCPP+xObSqlsE1PAvG0bIUtg==",
+    "signatures": [
+     {
+      "sig": "MEUCIFl4xg1DRUzTKRtsfDU4fsmvC9bfwsFQmD31Au8cfrU4AiEA1o6/Bfn5IvbiU7sK5S6eyNwCgaqmc2E5PV/No1EIhMI=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "unpackedSize": 3958290
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.0-canary.20260828T171753": {
+   "name": "zod",
+   "version": "4.5.0-canary.20260828T171753",
+   "dist": {
+    "shasum": "8236bd6b36c14ae18fc518f5bc37f955a8d4db02",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.0-canary.20260828T171753.tgz",
+    "fileCount": 828,
+    "integrity": "sha512-XP0Q58N1xYsFr3XNcksyJ5MYyJJrAuAEdb7VxEblMlqQ1Z2XN1vT3JNwAszAVKQKtxnhkP2ORKGYJqOHWlZeRg==",
+    "signatures": [
+     {
+      "sig": "MEQCICaXKzk3H+pfs9RYd04xgJ/7none6JzdDuWJymCzW0M+AiBG/IhUlNYPNCguBwiGKOh9gYgaAn7FrLHhY4HEtHhZLQ==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEQCICw/6Ra6C/sj79C5KbmDwEpFDW2aUmqXqdRy5/qsgiYfAiAOgawTyu4PSzZvdn57s3pyl1jOuDauEJ/B2aivhlrTJw==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.0-canary.20260828T171753",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5764256
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.0": {
+   "name": "zod",
+   "version": "4.5.0",
+   "dist": {
+    "shasum": "26bfa8e9e394ca40b2ddb722c175652103ed3a2f",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.0.tgz",
+    "fileCount": 828,
+    "integrity": "sha512-FSVkRSv3SBc0aefry5kxuD46ExRwtWWyUPjyXHZt00YRF81+MX8rdQm8aJwlL4NLMqcJABseHr66OJuc+0LkDw==",
+    "signatures": [
+     {
+      "sig": "MEUCIQCIbI3tD8tYuBwFSUWDAy/W+XmNcros3aXMPWmXApRSIAIgX6/dAhWsjlQcZljhNAq/+PbkSb0XZ1X4Wij3TYeeBpI=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIHVCOk3jPtbzI3I+X4LI7B/HMwmITbjAT/jLb/vlGzlhAiEApxJlkbpwMhTAMcUtTUU1kQsonJiacM3e8avdtuxKYT4=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.0",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5764233
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.0-canary.20260828T163622": {
+   "name": "zod",
+   "version": "4.5.0-canary.20260828T163622",
+   "dist": {
+    "shasum": "bcac57c992171661d5a2f25a636e2c2673ac128e",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.0-canary.20260828T163622.tgz",
+    "fileCount": 827,
+    "integrity": "sha512-RNe49RRwx3bl8LONIWRXWWj298F9l7b0nh3L0JqosQ0V7LqiM66VQUgTAu3u5K8fhBZXlK4mbb9K4vj3RIvldQ==",
+    "signatures": [
+     {
+      "sig": "MEQCIE0d1UpkS/MOgAX1f4ejz2XySXJ+8BkCvmjxF8CYUbZZAiAObb7T+CCM9h3nNyKKhug61/0nMh8s7CA0dzIjteZ06g==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEYCIQDu8X17FimhxjLHMk6GrpXuZRL0Uan9LbSo5DuUxsgO3QIhAJnXfQD7n/pzQ7nID+bF3BcrpoEwlrRiVJe5GZaphvGL",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.0-canary.20260828T163622",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5756200
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.0-canary.20260825T051321": {
+   "name": "zod",
+   "version": "4.5.0-canary.20260825T051321",
+   "dist": {
+    "shasum": "7cff2d6f333e9de2b9bbb18d26be28190df38e2b",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.0-canary.20260825T051321.tgz",
+    "fileCount": 816,
+    "integrity": "sha512-LkkrigysWk3GyoLh944XIxUjSXpqrgPqSkI+8vUR4jok4/NO2j42J63a897djDkNh+Z92b4TwvIUo0uEWoUnSA==",
+    "signatures": [
+     {
+      "sig": "MEUCIENwlxKQb9D+a4he+cyO3/bwIWpPLADxewtwbyoj1p7kAiEAy4PbRAFHSzRqdW3fHeXUA+RqpFL0YFyPeKm6wGJMso8=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIQDpCgjINCJgLtjzeDFfy+z6nG6VuG4vNRhiBqgEt19fbgIgQI9mDi0l1TXKqe/M/NbKQvMg0pCtOObm1Ei31Ajzr9A=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.0-canary.20260825T051321",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5657242
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.2": {
+   "name": "zod",
+   "version": "4.5.2",
+   "dist": {
+    "shasum": "b580586f06ac3758aea39b2c2a319f90987aa477",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.2.tgz",
+    "fileCount": 828,
+    "integrity": "sha512-XkYXCol10+ba/6F/cueWV+TezUeOqXW0hdeJt5CdXjTYeAgAQg5N03RQdJ80mhfFE72+pblvYMW4wy2Qp4Qbrg==",
+    "signatures": [
+     {
+      "sig": "MEQCICm9//Og1iIaXoC7Tj0e7lKfxweiVf3HpajM7RpLSawsAiA09ebtoGr9YWWTx3GGU1CbxCe4UmMitntKLIbXSLFnJg==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIQCOSPMGj8pvmArPuNSxasYlYpY1MfvfDNFI6g+1kKMcOwIgTr/4JsrA2knDBj+9ALcQD+4TFvUNJierBIUSTxy1eJE=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.2",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5765223
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.3": {
+   "name": "zod",
+   "version": "4.5.3",
+   "dist": {
+    "shasum": "eed81c34989f66e7c06f579b7c99fe96ccfa75ab",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.3.tgz",
+    "fileCount": 828,
+    "integrity": "sha512-DVADDs2rc+nEbqt+Lsd1ESk6FokySOACfLuon6MNrLnFfE4EBdgb3DcXrnHmngIZBBdPz2PJMPBtgzaMIk59ZA==",
+    "signatures": [
+     {
+      "sig": "MEYCIQDAqIs2wUgAPcbdQz4hckU7sRoNSTn0fC6ZkJLsgfDAeAIhAM35O4XcEFjK1iXg7bgXn33R9RGFr6jUV/g+B8SkR48Z",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCICNm2ZbP6NHPSWlJusssGe1AJnqUBpBre+6nda0F2HwXAiEAl43c7Rpx6ZOsGepHpanqC0OTzp01rN6RBYv6DsigBSE=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.3",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5788903
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.5.4": {
+   "name": "zod",
+   "version": "4.5.4",
+   "dist": {
+    "shasum": "e215c62420c528dd7951e31fb52c5438f1fd184a",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.5.4.tgz",
+    "fileCount": 828,
+    "integrity": "sha512-sC95tT5iHHH9gtpj6A81kh+NEaRAUFN+qlUPDUbRfOMvNf5QCBqsb3WgvnpVtK5Y+4UfA6KqufotuTvMGiTlsA==",
+    "signatures": [
+     {
+      "sig": "MEQCICri4UfylRK0uCGrbB/cknI+ZSMb72PmYGeAJElkXuoLAiAcrEuaYlxUrjfzPRzjVpk9hwvkRhslv/W+/Vv2Bq1Ucw==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEQCIGy8EHevCalPYw01l1fQvud9pcNJRSj5A7GNl9IZm0/DAiBU+Fd58Eus+kxPC+KdC1KrIQCVNzSxjzz3d4XItmkLfg==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.5.4",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 5797652
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.0": {
+   "name": "zod",
+   "version": "4.6.0",
+   "dist": {
+    "shasum": "97011e7672443e94d63493424138e280d83a8e71",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.0.tgz",
+    "fileCount": 834,
+    "integrity": "sha512-iIvwyDnebKYpww2ta0DjaNOL8RnVLmPMhgWyOzlW9y0EIIxv5gl+H6Y0ONpt83HqjGqkk78uWp6xWtpxzZdPbw==",
+    "signatures": [
+     {
+      "sig": "MEQCIDPK1gtuQCTFkPSyO4hrF8B15FRhlHs47GLXt8p9z5P7AiBlHDaD9ilgufA2b14t9v9Z+8sWqXhpR3BUWlwMdV5AjA==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIDzArdTe/7aJgIm/Z5A3vgIbBVlSuHvUgTfzmj/vButtAiEAo13RDrVefk5DxddJUJmCPjFiMhHiCoAFNvZx0/Squxs=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.0",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6090747
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.1": {
+   "name": "zod",
+   "version": "4.6.1",
+   "dist": {
+    "shasum": "08a340def8104c8381a7796af3806e4633025390",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.1.tgz",
+    "fileCount": 840,
+    "integrity": "sha512-341aRWQsve0rvronKNTqZpjmzdbUDlFuzHaI/XLg/Ej82qffDJRRfBTCuv7+9q/rMjB6LSLyEBnW4InJeMtt/Q==",
+    "signatures": [
+     {
+      "sig": "MEQCIB/qvZ/dPyKgqUnMtOI0d2+SESQpFMX38SgcxudwF2hXAiBDSXZC8dQLOjJe0uAMjCechYrfGgIdtLa652sFM020OA==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEYCIQC+ekEA2hfvcWbfA7O46v82b/Qx+hGYWeAoUH7Dh8uPZgIhAPbl16JyS5tRXmDQbgWl7h5r+iz/wzUcW1XYDyelAKNI",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.1",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6123905
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.2": {
+   "name": "zod",
+   "version": "4.6.2",
+   "dist": {
+    "shasum": "91b2ce79ec994eaa42675499166587d3d223c961",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.2.tgz",
+    "fileCount": 840,
+    "integrity": "sha512-lh5RCAGFa1Cm2hjtNwLQhSs/AsqdWnTQaBER9fEwN/88pSh7KOtJavtBx/0VlkN/uFd61SwYmljLMDAsHlvzBQ==",
+    "signatures": [
+     {
+      "sig": "MEUCIQDnheQkVg4T6e/byIcXEUeNuCSaKTNXlJmIDXtMdzUVQQIgIPzYm5itlD0XFRoROg/iWCNmOjCe/ZmUnM+RMjVkQx8=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEYCIQDpI3mM/zAyLLY+VzkKIgGHgikxQGRyC5nUYDwGDOVA5wIhALbYHc6bzLAVYD7DpPcCnk3JMINgc5OyzNE+8zxpv+xw",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.2",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6127795
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.3": {
+   "name": "zod",
+   "version": "4.6.3",
+   "dist": {
+    "shasum": "6003d0ef8334133480028e0647bb93907d95b46e",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.3.tgz",
+    "fileCount": 840,
+    "integrity": "sha512-qTMC0QXIpf4iH+G0rCJl6ZjKiFpqAU9++JDN8tqts3KP58MWeJU/in9tDccsHqlOolCIrBKsiPXR8vCLhe4QhA==",
+    "signatures": [
+     {
+      "sig": "MEUCIBL4k6Z2o9F7lYII4Lc4Q4Lfc+LR1jEi9pfVi9UkfrU6AiEA3k8gFq7GLiwhnv8pNuqQo3GskifdwxT8OcQdjAPy3tw=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIF94RMLZpgKDz69XySlWG4iRxEvuNyOQZ1JFVcp6TsgGAiEApTRHGhsH1dEVmzzID+biHbqbDhCOTfYmPHmFZGXXqEk=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.3",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6102659
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.4": {
+   "name": "zod",
+   "version": "4.6.4",
+   "dist": {
+    "shasum": "1466178e4d8f9cedac31d093ccb7a1f0f97c99dc",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.4.tgz",
+    "fileCount": 840,
+    "integrity": "sha512-AXSD6hvGdvRjajG/l1cC+d6IrhH+sjmPKtYeQdJIK8MFJl3LyClzS+o/YsVC+zQZPupAaeH5skwwm8YqYH7BqA==",
+    "signatures": [
+     {
+      "sig": "MEYCIQDP3fju2ymlqDWeewlKK/EOj+rIe8hYEWkikdGJZkGnPwIhAPO/v9qaYtzyznd8rtfOV2yuYjIgvm9hM4U3q233TTny",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEUCIQCbhE0jBO3Xo+TrB4v2YHft0W8UL6sYfHB7y8GnciGdjwIgHnQx70staJ9odkn3jtyVqqIpK94qZaxcj2B7bfq4mdc=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.4",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6138878
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.5": {
+   "name": "zod",
+   "version": "4.6.5",
+   "dist": {
+    "shasum": "e3af3edbdc260239c52f73caad05dbbffe6e82cd",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.5.tgz",
+    "fileCount": 840,
+    "integrity": "sha512-v5l/aFXZQeai4awLbOpSoHecE9UiMrnfx75tEXLjNonXVARxQ5mOeipTjROUchszUNCqnE+hqAMujRsRHsut2Q==",
+    "signatures": [
+     {
+      "sig": "MEUCIDtkjZOq6lmdtsdqBESzHORjYxE3jnbtCMlc6fp5KcXBAiEAx7qf7EGotCL3tQfTVb+gukRlzOmeGDbJR+8DrkwN+Vs=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     },
+     {
+      "sig": "MEQCIBNNqEXGwMQtbIAF5A2Z8IDOhQQVSkHwQAkmsgywNJSCAiAfbEx/zArqNnn/f4OQedpGwu17tlhIWsBJ1+yBFjssqQ==",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.5",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6140311
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.6": {
+   "name": "zod",
+   "version": "4.6.6",
+   "dist": {
+    "shasum": "0bb0cf57b87011a71ec28ed2e1b51f6455563f9a",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.6.tgz",
+    "fileCount": 840,
+    "integrity": "sha512-4UmzQUF5fxvfcYHlbjBmejU+w+hbDnWFx4aS8kBx7nPBHcO2SqPbpAG8snbdg+Xse4pRefR98hgjFgIMCI/UhA==",
+    "signatures": [
+     {
+      "sig": "MEUCIHpoPrWDI7F55Qk5Ui/NLGa7dhfGOYnnEir/bs+C2ndqAiEA/mTm+3HqkrfYFIO5EdqgobnYvOMuO8mZJ/Y4h54tbdw=",
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+     }
+    ],
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.6",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "unpackedSize": 6148944
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  },
+  "4.6.7": {
+   "name": "zod",
+   "version": "4.6.7",
+   "dist": {
+    "shasum": "e806cf64a7f4e37635ce9f2f52c04c3766f75e5b",
+    "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
+    "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==",
+    "fileCount": 840,
+    "unpackedSize": 6148944,
+    "attestations": {
+     "url": "https://registry.npmjs.org/-/npm/v1/attestations/zod@4.6.7",
+     "provenance": {
+      "predicateType": "https://slsa.dev/provenance/v1"
+     }
+    },
+    "signatures": [
+     {
+      "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+      "sig": "MEUCIQCwQ7Os025hoW1C24cDvgD4t5gynQpYlWHx1ok/Bke33AIgPP2J7w4z9B/fqA62pHpEBvjlB5ScCMm3c0adt03XQlY="
+     }
+    ]
+   },
+   "funding": "https://github.com/sponsors/colinhacks"
+  }
+ },
+ "modified": "2026-10-12T16:29:38.042Z"
+}

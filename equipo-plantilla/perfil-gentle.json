@@ -1,0 +1,60 @@
+{
+  "kind": "gentle-pi.agent_model_profiles",
+  "version": 1,
+  "profiles": {
+    "Flujo": {
+      "orchestrator": {
+        "model": "anthropic/claude-opus-5-5",
+        "thinking": "high"
+      },
+      "review-refuter": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "review-validator": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "jd-judge-a": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "jd-judge-b": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "jd-fix-agent": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "gentle-ai-explore": {
+        "model": "anthropic/claude-haiku-5-5",
+        "thinking": "low"
+      },
+      "gentle-ai-verify": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "medium"
+      },
+      "gentle-ai-worker": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "review-readability": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "review-reliability": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "review-resilience": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      },
+      "review-risk": {
+        "model": "anthropic/claude-sonnet-5-5",
+        "thinking": "high"
+      }
+    }
+  }
+}

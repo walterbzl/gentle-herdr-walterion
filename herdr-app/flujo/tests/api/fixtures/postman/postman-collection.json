@@ -1,0 +1,36 @@
+{
+  "info": { "name": "Muestra", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [
+    {
+      "name": "Tickets",
+      "item": [
+        {
+          "name": "Listar",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Accept", "value": "application/json" }, { "key": "X-Off", "value": "1", "disabled": true }],
+            "url": { "raw": "{{baseUrl}}/api/tickets?page=1", "host": ["{{baseUrl}}"], "path": ["api", "tickets"], "query": [{ "key": "page", "value": "1" }] }
+          }
+        },
+        {
+          "name": "Crear",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"titulo\": \"hola\"\n}" },
+            "url": { "raw": "{{baseUrl}}/api/tickets", "host": ["{{baseUrl}}"], "path": ["api", "tickets"] }
+          }
+        },
+        {
+          "name": "Detalle",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/tickets/:id/detalles/{{detalleId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Raíz",
+      "request": { "method": "get", "url": { "raw": "http://localhost:3000/health" } }
+    },
+    { "name": "Sin cuerpo form", "request": { "method": "POST", "body": { "mode": "formdata", "formdata": [] }, "url": { "raw": "{{baseUrl}}/upload", "path": ["upload"] } } }
+  ]
+}

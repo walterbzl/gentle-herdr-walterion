@@ -1,0 +1,12 @@
+Started development server: http://localhost:3010
+[02:50:21] INFO: BD OK
+    tipoA: 12
+    tipoB: 7
+[02:50:21] INFO: Servidor escuchando
+    port: "3010"
+[04:20:20] INFO: <-- GET /api/salud
+[04:20:20] INFO: --> GET /api/salud 200 1ms
+[04:23:59] INFO: <-- GET /api/salud
+[04:23:59] INFO: --> GET /api/salud 200 0ms
+[04:24:06] INFO: <-- GET /api/salud
+[04:24:06] INFO: --> GET /api/salud 200 0ms

@@ -1,0 +1,12 @@
+{
+  "place": "none",
+  "title": "Logs: servidores y archivos",
+  "palette": [
+    {
+      "title": "Logs: servidores y archivos",
+      "command": "es-tabs.logs",
+      "group": "Flujo",
+      "words": "logs registros servidor archivo tail logscope errores backend frontend log viewer"
+    }
+  ]
+}
